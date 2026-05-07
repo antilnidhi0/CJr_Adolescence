@@ -1,0 +1,2479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OMNIGRID | Class 7 Biology | Adolescence: A Stage of Growth and Change</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Baloo+2:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== MODERN MEDICAL SKETCH / BIOLOGICAL WATERCOLOR THEME ===== */
+/* Override root variables for new aesthetic */
+:root{
+  --primary:#2A6B8A;--primary-light:#3A8BAA;--secondary:#E86B50;
+  --accent:#E8A83B;--green:#4A9B7A;--pink:#C25B7A;--blue:#3A7BB5;
+  --bg:#F4F1EC;--card:#FFFFFF;--card2:#F0EDE7;
+  --text:#2A2830;--text-muted:#6B6478;
+  --border:rgba(42,107,138,0.15);--radius:18px;
+  --shadow:0 4px 24px rgba(42,107,138,0.10);
+  /* Topic accent colors */
+  --t1:#5BA58C;/* Mint Green */
+  --t2:#C25B7A;/* Coral Pink */
+  --t3:#8B6BB5;/* Soft Lavender */
+  --t4:#C8A83A;/* Lemon Yellow */
+  --t5:#4A8BB5;/* Sky Blue */
+}
+
+/* Paper texture bg */
+body{
+  background-color:var(--bg);
+  background-image:
+    linear-gradient(rgba(42,107,138,0.03) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(42,107,138,0.03) 1px,transparent 1px);
+  background-size:32px 32px;
+}
+
+/* ===== HERO — High-tech Glassmorphism Bio Theme ===== */
+.hero{
+  background:transparent;
+  min-height:96vh;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  position:relative;overflow:hidden;
+}
+#heroCanvas{
+  position:absolute;inset:0;width:100%;height:100%;
+  background:linear-gradient(160deg,#f0faf7 0%,#e8f4fb 35%,#f2eefa 65%,#fdf0f5 100%);
+}
+.chapter-pill{
+  background:rgba(255,255,255,0.55);
+  border:1.5px solid rgba(74,175,140,0.45);
+  color:#1A6B50;
+  font-size:0.76rem;
+  font-weight:800;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  padding:6px 22px;
+  border-radius:30px;
+  display:inline-block;
+  margin-bottom:18px;
+  backdrop-filter:blur(12px);
+  box-shadow:0 2px 16px rgba(74,175,140,0.15);
+  animation:pillFadeIn 1s 0.2s both;
+}
+@keyframes pillFadeIn{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
+
+/* Large "ADOLESCENCE" heading */
+.chapter-label-top{
+  font-family:'Baloo 2',sans-serif;
+  font-size:clamp(2.8rem,8.5vw,6.8rem);
+  font-weight:800;
+  letter-spacing:0.04em;
+  background:linear-gradient(135deg,#1A6B5A 0%,#2A8BA0 30%,#7B52B8 65%,#C25B7A 100%);
+  background-size:300% 300%;
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  animation:bigShimmer 6s ease-in-out infinite,bigFadeIn 1s 0.3s both;
+  line-height:1;margin-bottom:2px;display:block;
+  filter:drop-shadow(0 2px 20px rgba(74,155,140,0.22));
+}
+@keyframes bigShimmer{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes bigFadeIn{from{opacity:0;transform:scale(0.93) translateY(18px)}to{opacity:1;transform:scale(1) translateY(0)}}
+
+.hero-colon{
+  background:linear-gradient(135deg,#2A8BA0,#7B52B8);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero-title{
+  font-family:'Baloo 2',sans-serif;
+  font-size:clamp(1.2rem,2.8vw,1.9rem)!important;
+  font-weight:700;
+  background:linear-gradient(90deg,#1A5060,#4A2A7A);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  letter-spacing:0.02em;line-height:1.35;margin-bottom:4px;
+  animation:subFadeIn 1s 0.5s both;filter:none;
+}
+@keyframes subFadeIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+
+.hero-sub{
+  color:#3A5A68;font-size:0.95rem;font-weight:600;
+  margin-bottom:22px;animation:subFadeIn 1s 0.75s both;opacity:0.85;
+}
+.hero-title-line{
+  width:0;height:3px;
+  background:linear-gradient(90deg,#4ABFA0,#7B52B8,#C25B7A);
+  border-radius:4px;margin:10px auto 18px;
+  animation:lineGrow 1.4s 0.6s cubic-bezier(0.23,1,0.32,1) forwards;
+}
+@keyframes lineGrow{to{width:300px}}
+.mc1{background:linear-gradient(135deg,#5BA58C,#7EBFA8)} /* Mint green — Read Chapter */
+.mc2{background:linear-gradient(135deg,#C25B7A,#D97B98)} /* Coral Pink — Summary */
+.mc3{background:linear-gradient(135deg,#8B6BB5,#AA8ED4)}
+.mc4{background:linear-gradient(135deg,#C8A83A,#DEC069)}
+.mc5{background:linear-gradient(135deg,#8B6BB5,#4A8BB5)}
+.mc6{background:linear-gradient(135deg,#E86B50,#F0896E)}
+.mc7{background:linear-gradient(135deg,#2A6B8A,#3A8BAA)}
+.mc8{background:linear-gradient(135deg,#4A9B7A,#6AB89A)}
+
+/* ===== P1: READ CHAPTER — The Human Canvas ===== */
+/* Panel wrapper with topic-specific atmosphere */
+.chapter-read-wrapper{
+  background:var(--card);
+  border-radius:24px;
+  overflow:hidden;
+  box-shadow:0 8px 40px rgba(42,107,138,0.10);
+  border:1px solid rgba(42,107,138,0.12);
+}
+
+/* Topic header bars */
+.sec-nav-enhanced{
+  display:flex;flex-wrap:wrap;gap:8px;margin-bottom:0;
+  padding:20px 20px 0;
+  background:var(--card);
+}
+.sec-btn-enhanced{
+  border:2px solid transparent;
+  border-radius:30px;
+  padding:8px 18px;
+  cursor:pointer;
+  font-size:0.82rem;
+  font-weight:700;
+  font-family:'Baloo 2',sans-serif;
+  transition:all 0.25s;
+  color:#fff;
+  position:relative;
+  overflow:hidden;
+}
+.sec-btn-enhanced::before{
+  content:'';position:absolute;inset:0;
+  background:rgba(255,255,255,0);
+  transition:background 0.2s;
+}
+.sec-btn-enhanced:hover::before{background:rgba(255,255,255,0.15)}
+.sec-btn-e1{background:var(--t1)}
+.sec-btn-e2{background:var(--t2)}
+.sec-btn-e3{background:var(--t3)}
+.sec-btn-e4{background:var(--t4)}
+.sec-btn-e5{background:var(--t5)}
+.sec-btn-enhanced.active{
+  box-shadow:0 4px 18px rgba(0,0,0,0.20);
+  transform:translateY(-2px);
+  opacity:1!important;
+}
+
+/* Section spotlight band */
+.sec-spotlight{
+  height:6px;width:100%;
+  transition:background 0.4s;
+  margin:0;
+}
+
+/* Section content area */
+.section-content-enhanced{
+  padding:24px;
+  display:none;
+}
+.section-content-enhanced.active{display:block}
+
+/* Floating body-system silhouette (decorative) */
+.topic-backdrop{
+  position:relative;
+  overflow:hidden;
+}
+.topic-backdrop::before{
+  content:'';
+  position:absolute;
+  top:-20px;right:-30px;
+  width:160px;height:200px;
+  border-radius:50%;
+  opacity:0.06;
+  pointer-events:none;
+  transition:background 0.4s,opacity 0.4s;
+}
+.t1-backdrop::before{background:var(--t1)}
+.t2-backdrop::before{background:var(--t2)}
+.t3-backdrop::before{background:var(--t3)}
+.t5-backdrop::before{background:var(--t5)}
+.t5-backdrop::before{background:var(--t5)}
+
+/* Section heading style */
+.sec-heading-enhanced{
+  display:flex;align-items:center;gap:14px;
+  margin-bottom:20px;padding-bottom:16px;
+  border-bottom:2px solid var(--border);
+}
+.sec-num-enhanced{
+  width:40px;height:40px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:1.1rem;
+  flex-shrink:0;
+  box-shadow:0 3px 12px rgba(0,0,0,0.15);
+}
+.sec-title-enhanced{font-size:1.3rem;font-weight:800;color:var(--text)}
+
+/* Sketch-style h4 */
+.sketch-h4{
+  font-family:'Baloo 2',sans-serif;
+  font-size:1rem;
+  font-weight:700;
+  margin:20px 0 10px;
+  padding-left:12px;
+  border-left:3px solid;
+  color:var(--text);
+}
+
+/* Watercolor callouts */
+.wc-callout{
+  position:relative;
+  border-radius:16px;
+  padding:14px 18px;
+  margin:16px 0;
+  font-size:0.9rem;
+  line-height:1.7;
+  overflow:hidden;
+}
+.wc-callout::before{
+  content:'';
+  position:absolute;top:0;left:0;right:0;bottom:0;
+  opacity:0.08;
+  border-radius:16px;
+}
+.wc-callout-mint{background:rgba(91,165,140,0.1);border-left:4px solid var(--t1)}
+.wc-callout-mint::before{background:var(--t1)}
+.wc-callout-coral{background:rgba(194,91,122,0.1);border-left:4px solid var(--t2)}
+.wc-callout-coral::before{background:var(--t2)}
+.wc-callout-lavender{background:rgba(139,107,181,0.1);border-left:4px solid var(--t3)}
+.wc-callout-lavender::before{background:var(--t3)}
+.wc-callout-amber{background:rgba(200,168,58,0.1);border-left:4px solid var(--t4)}
+.wc-callout-amber::before{background:var(--t4)}
+.wc-callout-sky{background:rgba(74,139,181,0.1);border-left:4px solid var(--t5)}
+.wc-callout-sky::before{background:var(--t5)}
+
+/* Organic info cards */
+.wc-info-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin:16px 0}
+.wc-info-card{
+  border-radius:18px;
+  padding:18px;
+  font-size:0.88rem;
+  line-height:1.5;
+  position:relative;
+  overflow:hidden;
+  border:1px solid rgba(0,0,0,0.06);
+}
+.wc-info-card h5{font-family:'Baloo 2',sans-serif;font-size:0.98rem;margin-bottom:7px}
+.wc-card-mint{background:linear-gradient(135deg,rgba(91,165,140,0.12),rgba(91,165,140,0.05))}
+.wc-card-coral{background:linear-gradient(135deg,rgba(194,91,122,0.12),rgba(194,91,122,0.05))}
+.wc-card-lavender{background:linear-gradient(135deg,rgba(139,107,181,0.12),rgba(139,107,181,0.05))}
+.wc-card-amber{background:linear-gradient(135deg,rgba(200,168,58,0.12),rgba(200,168,58,0.05))}
+.wc-card-sky{background:linear-gradient(135deg,rgba(74,139,181,0.12),rgba(74,139,181,0.05))}
+
+/* Enhanced tables */
+.wc-table{width:100%;border-collapse:collapse;border-radius:14px;overflow:hidden;margin:16px 0;font-size:0.88rem}
+.wc-table th{color:#fff;padding:11px 14px;text-align:left;font-family:'Baloo 2',sans-serif;font-weight:700}
+.wc-table td{padding:10px 14px;border-bottom:1px solid var(--border)}
+.wc-table tr:nth-child(even) td{background:rgba(0,0,0,0.02)}
+.wc-table tr:hover td{background:rgba(42,107,138,0.04)}
+
+/* MCQ blocks — soft */
+.wc-mcq-block{
+  background:var(--card2);
+  border-radius:18px;
+  padding:18px;
+  margin-top:24px;
+  border:1px solid var(--border);
+}
+.wc-mcq-block h4{font-size:1rem;margin-bottom:14px;font-family:'Baloo 2',sans-serif}
+.mcq-opt{transition:all 0.2s;font-family:'Nunito',sans-serif}
+.mcq-opt:hover{border-color:var(--primary);background:rgba(42,107,138,0.05)}
+.mcq-opt.correct{background:rgba(74,155,122,0.12);border-color:var(--green);color:#1A5C3A}
+.mcq-opt.wrong{background:rgba(194,91,122,0.1);border-color:var(--pink);color:#7A1A3A}
+
+/* Myth fact — watercolor style */
+.wc-myth-grid{display:grid;gap:12px;margin:16px 0}
+.wc-myth-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.wc-myth-box{border-radius:14px;padding:14px;font-size:0.85rem;line-height:1.5}
+.wc-myth-box.myth{background:rgba(194,91,122,0.07);border-left:4px solid #C25B7A;color:#6A1A3A}
+.wc-myth-box.fact{background:rgba(74,155,122,0.08);border-left:4px solid #4A9B7A;color:#1A4A3A}
+.wc-myth-box strong{display:block;margin-bottom:4px;font-family:'Baloo 2',sans-serif}
+
+/* ===== P2: CHAPTER SUMMARY — New Flashcard Design ===== */
+.summary-intro{
+  background:linear-gradient(135deg,rgba(91,165,140,0.08),rgba(194,91,122,0.06));
+  border-radius:18px;
+  padding:18px 24px;
+  margin-bottom:24px;
+  border:1px solid rgba(91,165,140,0.2);
+}
+.fc-wc-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+  gap:18px;
+  margin-top:4px;
+}
+.fc-wc{
+  height:220px;
+  perspective:1000px;
+  cursor:pointer;
+}
+.fc-wc-inner{
+  position:relative;width:100%;height:100%;
+  transition:transform 0.65s cubic-bezier(0.23,1,0.32,1);
+  transform-style:preserve-3d;
+}
+.fc-wc.flipped .fc-wc-inner{transform:rotateY(180deg)}
+.fc-wc-front,.fc-wc-back{
+  position:absolute;inset:0;
+  border-radius:20px;
+  backface-visibility:hidden;
+  padding:22px;
+  display:flex;flex-direction:column;
+  justify-content:center;align-items:center;text-align:center;
+  border:1px solid rgba(255,255,255,0.3);
+  box-shadow:0 6px 24px rgba(0,0,0,0.10);
+}
+.fc-wc-front{position:relative;overflow:hidden;}
+.fc-wc-front::after{
+  content:'';position:absolute;
+  top:-30%;right:-20%;
+  width:80%;height:80%;
+  border-radius:50%;
+  background:rgba(255,255,255,0.1);
+  pointer-events:none;
+}
+.fc-wc-back{
+  background:var(--card);
+  backface-visibility:hidden;
+  transform:rotateY(180deg);
+  align-items:flex-start;
+  text-align:left;
+  padding:18px;
+}
+.fc-wc-icon{font-size:2.2rem;margin-bottom:8px;filter:drop-shadow(0 2px 6px rgba(0,0,0,0.15))}
+.fc-wc-name{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:1.05rem;color:#fff;margin-bottom:6px}
+.fc-wc-tap{font-size:0.7rem;color:rgba(255,255,255,0.75);letter-spacing:0.5px}
+.fc-wc-back-name{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:1rem;margin-bottom:8px}
+.fc-wc-def{font-size:0.82rem;line-height:1.55;color:var(--text);margin-bottom:8px}
+.fc-wc-ex{
+  background:rgba(91,165,140,0.1);
+  border:1px solid rgba(91,165,140,0.25);
+  border-radius:10px;
+  padding:7px 10px;
+  font-size:0.78rem;
+  color:#2A6B5A;
+  font-weight:600;
+  width:100%;
+}
+
+/* Summary topic headers */
+.summary-topic-header{
+  font-family:'Baloo 2',sans-serif;
+  font-size:1.05rem;
+  font-weight:800;
+  margin:28px 0 14px;
+  padding:8px 16px;
+  border-radius:30px;
+  color:#fff;
+  display:inline-block;
+}
+
+/* Sound feedback */
+.sound-ripple{
+  position:fixed;
+  pointer-events:none;
+  z-index:9999;
+  border-radius:50%;
+  width:40px;height:40px;
+  transform:scale(0);
+  opacity:0.6;
+  animation:rippleOut 0.5s ease-out forwards;
+}
+@keyframes rippleOut{
+  from{transform:scale(0);opacity:0.6}
+  to{transform:scale(3);opacity:0}
+}
+
+/* Keyword chip — new style */
+.kw{
+  color:var(--primary);
+  font-weight:700;
+  cursor:pointer;
+  border-bottom:2px dashed rgba(42,107,138,0.5);
+  transition:background 0.2s;
+  border-radius:4px;padding:0 3px;
+}
+.kw:hover{background:rgba(42,107,138,0.08)}
+
+/* Progress dots for chapter */
+.ch-progress-dots{
+  display:flex;gap:8px;justify-content:center;
+  padding:16px 0 0;
+}
+.ch-dot{
+  width:10px;height:10px;border-radius:50%;
+  background:var(--border);
+  transition:all 0.3s;
+  cursor:pointer;
+}
+.ch-dot.active{transform:scale(1.4);}
+
+@media(max-width:600px){
+  .wc-myth-row{grid-template-columns:1fr}
+  .fc-wc-grid{grid-template-columns:1fr 1fr}
+  .fc-wc{height:190px}
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Quicksand',sans-serif;color:var(--text);min-height:100vh;position:relative;z-index:1;}
+h1,h2,h3,h4{font-family:'Baloo 2',sans-serif}
+
+/* HEADER */
+.header{position:sticky;top:0;z-index:200;background:rgba(244,241,236,0.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-family:'Baloo 2',sans-serif;font-size:1.5rem;font-weight:800;background:linear-gradient(135deg,var(--primary),var(--t2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-1px}
+.header-mid{font-size:0.85rem;color:var(--text-muted);font-weight:600;text-align:center}
+.header-right{display:flex;align-items:center;gap:10px}
+.ch-badge{background:linear-gradient(135deg,var(--t1),var(--primary));color:#fff;padding:4px 12px;border-radius:20px;font-size:0.75rem;font-weight:700}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;min-height:360px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 20px 20px;text-align:center}
+#heroCanvas{position:absolute;inset:0;width:100%;height:100%}
+.hero-content{position:relative;z-index:3}
+.chapter-pill{display:inline-block;background:rgba(168,85,247,0.25);border:1px solid rgba(168,85,247,0.5);color:#D8B4FE;padding:6px 18px;border-radius:30px;font-size:0.8rem;font-weight:700;margin-bottom:14px;letter-spacing:1px}
+.hero-title{font-size:clamp(1.8rem,5vw,3rem);font-weight:800;background:linear-gradient(135deg,var(--primary) 0%,var(--pink) 50%,var(--secondary) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1.2;margin-bottom:10px}
+.hero-sub{color:rgba(220,210,255,0.9);font-size:1rem;font-weight:600;margin-bottom:20px}
+#showcaseCanvas{border-radius:var(--radius);background:rgba(255,255,255,0.10);border:1px solid rgba(255,255,255,0.20);display:block;margin:0 auto;max-width:600px;width:100%;backdrop-filter:blur(6px)}
+
+/* MENU CARDS */
+.menu-section{padding:20px 16px;position:relative;z-index:2}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px;max-width:1100px;margin:0 auto}
+.menu-card{
+  border-radius:var(--radius);padding:20px 10px 16px;cursor:pointer;text-align:center;
+  transition:transform 0.25s cubic-bezier(0.23,1,0.32,1),box-shadow 0.25s,filter 0.25s;
+  border:none;outline:none;color:#fff;
+  font-family:'Baloo 2',sans-serif;font-weight:700;font-size:0.82rem;line-height:1.3;
+  box-shadow:0 4px 20px rgba(0,0,0,0.14);
+  position:relative;overflow:hidden;
+}
+.menu-card::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(255,255,255,0.18) 0%,rgba(255,255,255,0) 60%);
+  pointer-events:none;
+}
+.menu-card::after{
+  content:'';position:absolute;
+  width:160%;height:160%;
+  top:-30%;left:-30%;
+  background:radial-gradient(circle,rgba(255,255,255,0.22) 0%,transparent 70%);
+  opacity:0;transition:opacity 0.3s;
+  pointer-events:none;
+}
+.menu-card:hover::after{opacity:1}
+.menu-card:hover{transform:translateY(-5px) scale(1.04);box-shadow:0 14px 36px rgba(0,0,0,0.22);filter:brightness(1.08)}
+.menu-card.active{transform:translateY(-5px) scale(1.04);box-shadow:0 14px 36px rgba(0,0,0,0.28);filter:brightness(1.1)}
+.menu-card .card-icon{font-size:1.9rem;display:block;margin-bottom:6px;transition:transform 0.3s;filter:drop-shadow(0 2px 4px rgba(0,0,0,0.18))}
+.menu-card:hover .card-icon{transform:scale(1.2) rotate(-5deg)}
+/* Ripple */
+.ripple{
+  position:absolute;border-radius:50%;
+  transform:scale(0);animation:rippleAnim 0.55s linear;
+  background:rgba(255,255,255,0.35);pointer-events:none;
+}
+@keyframes rippleAnim{to{transform:scale(4);opacity:0}}
+.mc1{background:linear-gradient(135deg,#FF6B35,#FF8C42)}
+.mc2{background:linear-gradient(135deg,#0891B2,#06B6D4)}
+.mc3{background:linear-gradient(135deg,#7C3AED,#A855F7)}
+.mc4{background:linear-gradient(135deg,#059669,#10B981)}
+.mc5{background:linear-gradient(135deg,#DB2777,#F472B6)}
+.mc6{background:linear-gradient(135deg,#D97706,#F59E0B)}
+.mc7{background:linear-gradient(135deg,#6C3CE1,#8B5CF6)}
+.mc8{background:linear-gradient(135deg,#0F766E,#14B8A6)}
+
+/* PANELS */
+.panel-container{max-width:980px;margin:0 auto;padding:0 16px 60px;position:relative;z-index:2}
+.panel{display:none;animation:fadeUp 0.3s ease}
+.panel.active{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.panel-title{font-family:'Baloo 2',sans-serif;font-size:1.4rem;font-weight:800;color:var(--text);margin-bottom:16px;padding-top:20px;border-left:4px solid var(--primary);padding-left:14px}
+
+/* SECTION NAV */
+.sec-nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.sec-btn{background:var(--card2);border:1px solid var(--border);border-radius:30px;padding:6px 14px;cursor:pointer;font-size:0.8rem;font-weight:700;color:var(--primary);transition:all 0.2s}
+.sec-btn.active,.sec-btn:hover{background:var(--primary);color:#fff;border-color:var(--primary)}
+.section-content{display:none}.section-content.active{display:block}
+
+/* PROSE */
+.prose{line-height:1.8;color:var(--text);margin-bottom:12px;font-size:0.95rem}
+.section-header{display:flex;align-items:center;gap:12px;margin-bottom:16px;padding-bottom:12px;border-bottom:2px solid var(--border)}
+.sec-num{background:var(--primary);color:#fff;border-radius:12px;padding:4px 12px;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:1rem}
+.sec-title{font-size:1.3rem;font-weight:800;color:var(--text)}
+.callout{background:linear-gradient(135deg,#FFF7ED,#FEF3C7);border-left:4px solid var(--accent);border-radius:12px;padding:14px 16px;margin:16px 0;font-size:0.9rem}
+.callout strong{color:var(--accent);font-family:'Baloo 2',sans-serif}
+.callout-green{background:linear-gradient(135deg,#F0FDF4,#ECFDF5);border-left:4px solid var(--green)}
+.callout-pink{background:linear-gradient(135deg,#FDF2F8,#FCE7F3);border-left:4px solid var(--pink)}
+.callout-blue{background:linear-gradient(135deg,#EFF6FF,#DBEAFE);border-left:4px solid var(--blue)}
+.kw{color:var(--primary);font-weight:700;cursor:pointer;border-bottom:2px dashed var(--primary-light);transition:background 0.2s;border-radius:4px;padding:0 2px}
+.kw:hover{background:rgba(108,60,225,0.1)}
+
+/* KW POPUP */
+.kw-popup{position:fixed;z-index:9999;background:#1E1040;color:#fff;border-radius:14px;padding:14px 16px;max-width:280px;box-shadow:0 8px 32px rgba(0,0,0,0.3);font-size:0.85rem;display:none;pointer-events:none}
+.kw-popup .kw-title{color:#F59E0B;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:1rem;margin-bottom:6px}
+.kw-popup .kw-def{margin-bottom:8px;line-height:1.5}
+.kw-popup .kw-ex{background:rgba(5,150,105,0.2);border:1px solid var(--green);border-radius:8px;padding:6px 10px;font-size:0.8rem;color:#6EE7B7}
+
+/* INFO BOXES */
+.info-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:16px 0}
+.info-card{border-radius:14px;padding:16px;font-size:0.88rem;line-height:1.5}
+.info-card h5{font-family:'Baloo 2',sans-serif;font-size:1rem;margin-bottom:6px}
+.info-card.male{background:linear-gradient(135deg,#EFF6FF,#DBEAFE);border:1px solid #93C5FD}
+.info-card.female{background:linear-gradient(135deg,#FDF2F8,#FCE7F3);border:1px solid #F9A8D4}
+.info-card.both{background:linear-gradient(135deg,#F0FDF4,#DCFCE7);border:1px solid #86EFAC}
+
+/* TABLE */
+.info-table{width:100%;border-collapse:collapse;border-radius:12px;overflow:hidden;margin:16px 0;font-size:0.88rem}
+.info-table th{background:var(--primary);color:#fff;padding:10px 12px;text-align:left;font-family:'Baloo 2',sans-serif}
+.info-table td{padding:9px 12px;border-bottom:1px solid var(--border)}
+.info-table tr:nth-child(even) td{background:var(--card2)}
+.info-table tr:hover td{background:rgba(108,60,225,0.06)}
+
+/* MCQ in chapter */
+.mcq-block{background:var(--card2);border-radius:var(--radius);padding:16px;margin-top:20px}
+.mcq-block h4{font-size:1rem;margin-bottom:12px;color:var(--primary);font-family:'Baloo 2',sans-serif}
+.mcq-item{margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid var(--border)}
+.mcq-item:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.mcq-q{font-weight:600;margin-bottom:8px;font-size:0.9rem}
+.mcq-opts{display:flex;flex-direction:column;gap:6px}
+.mcq-opt{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:8px 12px;cursor:pointer;font-size:0.85rem;transition:all 0.2s;text-align:left}
+.mcq-opt:hover{border-color:var(--primary);background:rgba(108,60,225,0.05)}
+.mcq-opt.correct{background:#ECFDF5;border-color:var(--green);color:var(--green)}
+.mcq-opt.wrong{background:#FEF2F2;border-color:#EF4444;color:#EF4444}
+.mcq-feedback{margin-top:8px;font-size:0.82rem;padding:6px 10px;border-radius:8px;display:none}
+.mcq-feedback.show{display:block}
+.mcq-feedback.correct{background:#ECFDF5;color:var(--green)}
+.mcq-feedback.wrong{background:#FEF2F2;color:#EF4444}
+
+/* FLASHCARDS */
+.flashcard-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.flashcard{height:210px;perspective:1000px;cursor:pointer}
+.fc-inner{position:relative;width:100%;height:100%;transition:transform 0.6s;transform-style:preserve-3d}
+.flashcard.flipped .fc-inner{transform:rotateY(180deg)}
+.fc-front,.fc-back{position:absolute;inset:0;border-radius:var(--radius);backface-visibility:hidden;padding:20px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.fc-front{color:#fff}
+.fc-back{background:var(--card);backface-visibility:hidden;transform:rotateY(180deg);padding:16px;align-items:flex-start;text-align:left}
+.fc-icon{font-size:2rem;margin-bottom:8px}
+.fc-name{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:1.05rem;margin-bottom:6px}
+.fc-tap{font-size:0.72rem;opacity:0.8}
+.fc-def{font-size:0.82rem;line-height:1.5;margin-bottom:8px;color:var(--text)}
+.fc-example{background:#ECFDF5;border-radius:8px;padding:8px;font-size:0.78rem;color:var(--green);font-weight:600;width:100%}
+
+/* QUIZ (Masterclass) */
+.quiz-level-btn{padding:10px 20px;border-radius:30px;border:2px solid var(--primary);background:transparent;cursor:pointer;font-weight:700;font-size:0.85rem;transition:all 0.2s;font-family:'Baloo 2',sans-serif;color:var(--primary)}
+.quiz-level-btn.active{background:var(--primary);color:#fff}
+.quiz-card{background:var(--card);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.quiz-progress-bar{height:8px;background:var(--card2);border-radius:10px;margin-bottom:16px;overflow:hidden}
+.quiz-progress-fill{height:100%;background:linear-gradient(90deg,var(--primary),var(--pink));border-radius:10px;transition:width 0.4s}
+.quiz-score{font-weight:700;color:var(--primary);font-family:'Baloo 2',sans-serif}
+.quiz-q-text{font-size:1rem;font-weight:700;margin-bottom:16px;line-height:1.5}
+.diff-tag{display:inline-block;padding:2px 10px;border-radius:20px;font-size:0.72rem;font-weight:700;margin-bottom:8px}
+.diff-easy{background:#ECFDF5;color:var(--green)}
+.diff-medium{background:#FFF7ED;color:#D97706}
+.diff-hard{background:#FEF2F2;color:#EF4444}
+.quiz-opt{width:100%;text-align:left;background:var(--card2);border:2px solid var(--border);border-radius:12px;padding:10px 14px;cursor:pointer;font-size:0.9rem;margin-bottom:8px;transition:all 0.2s;font-family:'Quicksand',sans-serif;font-weight:600}
+.quiz-opt:hover:not(:disabled){border-color:var(--primary);background:rgba(108,60,225,0.08)}
+.quiz-opt.correct{background:#ECFDF5;border-color:var(--green);color:var(--green)}
+.quiz-opt.wrong{background:#FEF2F2;border-color:#EF4444;color:#EF4444}
+.quiz-explanation{background:var(--card2);border-radius:10px;padding:12px;font-size:0.85rem;margin-top:10px;display:none;line-height:1.5}
+.quiz-explanation.show{display:block}
+.next-btn{background:linear-gradient(135deg,var(--primary),var(--pink));color:#fff;border:none;border-radius:30px;padding:10px 28px;cursor:pointer;font-weight:700;font-family:'Baloo 2',sans-serif;font-size:0.95rem;margin-top:12px;display:none}
+.next-btn.show{display:inline-block}
+.score-card{text-align:center;padding:32px}
+.score-big{font-size:3rem;font-weight:800;font-family:'Baloo 2',sans-serif;background:linear-gradient(135deg,var(--primary),var(--pink));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.grade-badge{display:inline-block;padding:8px 24px;border-radius:30px;font-size:1.2rem;font-weight:800;font-family:'Baloo 2',sans-serif;margin:12px 0}
+
+/* MIND MAP */
+#mindmap-svg{width:100%;max-width:900px;display:block;margin:0 auto;border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow);border:1px solid var(--border)}
+
+/* ACTIVITIES */
+.activity-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.activity-card{background:var(--card);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);border:1px solid var(--border)}
+.activity-title{font-family:'Baloo 2',sans-serif;font-weight:700;font-size:1.05rem;margin-bottom:6px;color:var(--primary)}
+.activity-desc{font-size:0.85rem;color:var(--text-muted);margin-bottom:14px}
+.act-btn{background:linear-gradient(135deg,var(--primary),var(--primary-light));color:#fff;border:none;border-radius:20px;padding:7px 18px;cursor:pointer;font-weight:700;font-size:0.82rem;font-family:'Baloo 2',sans-serif;transition:transform 0.2s}
+.act-btn:hover{transform:translateY(-2px)}
+.act-area{margin-top:12px;background:var(--card2);border-radius:12px;padding:12px;display:none}
+.act-area.show{display:block}
+.act-feedback{margin-top:8px;font-size:0.85rem;padding:8px;border-radius:8px;font-weight:600}
+.act-feedback.correct{background:#ECFDF5;color:var(--green)}
+.act-feedback.wrong{background:#FEF2F2;color:#EF4444}
+.show-sol-btn{background:var(--primary);color:#fff;border:none;border-radius:20px;padding:6px 14px;cursor:pointer;font-size:0.82rem;font-weight:700;margin-top:8px}
+.solution-box{background:var(--card2);border-radius:10px;padding:12px;margin-top:8px;display:none;font-size:0.85rem;line-height:1.6;border-left:3px solid var(--primary)}
+.solution-box.show{display:block}
+
+/* REPORT CARD */
+.report-hero{background:linear-gradient(135deg,var(--primary),var(--pink));color:#fff;border-radius:var(--radius);padding:24px;text-align:center;margin-bottom:20px}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}
+.stat-card{background:var(--card);border-radius:14px;padding:16px;text-align:center;box-shadow:var(--shadow)}
+.stat-val{font-size:1.8rem;font-weight:800;font-family:'Baloo 2',sans-serif;color:var(--primary)}
+.stat-label{font-size:0.75rem;color:var(--text-muted);font-weight:600}
+.topic-bar{margin-bottom:10px}
+.topic-label{font-size:0.82rem;font-weight:600;margin-bottom:4px;display:flex;justify-content:space-between}
+.bar-bg{height:10px;background:var(--card2);border-radius:10px;overflow:hidden}
+.bar-fill{height:100%;border-radius:10px;background:linear-gradient(90deg,var(--primary),var(--pink));transition:width 0.8s}
+.topic-tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.topic-tag{padding:4px 12px;border-radius:20px;font-size:0.78rem;font-weight:700}
+.tag-strong{background:#ECFDF5;color:var(--green)}
+.tag-weak{background:#FFF7ED;color:#D97706}
+
+/* CHAT / ASK DOUBT */
+.chat-box{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;border:1px solid var(--border)}
+.chat-header{background:linear-gradient(135deg,#0F766E,#14B8A6);color:#fff;padding:16px 20px}
+.chat-msgs{height:360px;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:82%;padding:10px 14px;border-radius:14px;font-size:0.88rem;line-height:1.5}
+.msg.bot{background:var(--card2);border-radius:14px 14px 14px 4px;align-self:flex-start}
+.msg.user{background:linear-gradient(135deg,var(--primary),var(--primary-light));color:#fff;border-radius:14px 14px 4px 14px;align-self:flex-end}
+.chat-suggestions{display:flex;flex-wrap:wrap;gap:8px;padding:12px 16px;border-top:1px solid var(--border)}
+.sug-btn{background:var(--card2);border:1px solid var(--border);border-radius:20px;padding:6px 12px;cursor:pointer;font-size:0.78rem;font-weight:600;color:var(--primary);transition:all 0.2s}
+.sug-btn:hover{background:var(--primary);color:#fff}
+.chat-input-row{display:flex;gap:8px;padding:12px 16px;border-top:1px solid var(--border);align-items:center}
+.chat-input{flex:1;border:1px solid var(--border);border-radius:10px;padding:8px 12px;font-size:0.88rem;font-family:'Nunito',sans-serif;outline:none}
+.chat-input:focus{border-color:var(--primary)}
+.send-btn,.mic-btn{border:none;border-radius:10px;padding:8px 12px;cursor:pointer;font-size:1rem;transition:all 0.2s}
+.send-btn{background:var(--primary);color:#fff}
+.mic-btn{background:var(--card2);color:var(--text)}
+.mic-btn:hover,.send-btn:hover{transform:translateY(-2px)}
+.chat-typing{font-size:0.8rem;color:var(--text-muted);padding:4px 16px;display:none}
+
+/* FAB */
+.fab{position:fixed;bottom:24px;right:24px;z-index:500;background:linear-gradient(135deg,var(--primary),var(--pink));color:#fff;border:none;border-radius:50%;width:56px;height:56px;font-size:1.4rem;cursor:pointer;box-shadow:0 6px 24px rgba(108,60,225,0.35);transition:transform 0.2s}
+.fab:hover{transform:scale(1.1)}
+.fab-panel{position:fixed;bottom:90px;right:24px;z-index:499;background:var(--card);border-radius:var(--radius);box-shadow:0 8px 40px rgba(0,0,0,0.18);width:320px;display:none;overflow:hidden;border:1px solid var(--border)}
+.fab-panel.show{display:block}
+
+/* TOAST */
+.toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#1E1040;color:#fff;padding:10px 20px;border-radius:30px;font-size:0.85rem;font-weight:600;z-index:9999;display:none}
+.toast.show{display:block}
+
+/* TTS POPUP */
+.tts-popup{position:fixed;z-index:9998;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:10px 14px;box-shadow:0 4px 20px rgba(0,0,0,0.15);display:none;align-items:center;gap:8px;font-size:0.82rem}
+.tts-popup.show{display:flex}
+.tts-btn{border:none;background:var(--card2);border-radius:8px;padding:4px 10px;cursor:pointer;font-size:0.78rem;font-weight:700;color:var(--primary)}
+.tts-speed{border:1px solid var(--border);border-radius:6px;padding:2px 6px;font-size:0.78rem}
+
+/* MYTH FACT */
+.myth-fact-grid{display:grid;gap:10px;margin:16px 0}
+.myth-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.myth-box{border-radius:12px;padding:12px;font-size:0.85rem;line-height:1.5}
+.myth-box.myth{background:#FEF2F2;border-left:4px solid #EF4444;color:#7F1D1D}
+.myth-box.fact{background:#ECFDF5;border-left:4px solid var(--green);color:#064E3B}
+.myth-box strong{display:block;margin-bottom:4px;font-family:'Baloo 2',sans-serif;font-size:0.95rem}
+
+/* FILL BLANK */
+.fill-blank{border:none;border-bottom:2px solid var(--primary);background:transparent;font-family:'Nunito',sans-serif;font-size:0.9rem;padding:2px 4px;width:120px;outline:none;color:var(--primary);font-weight:700}
+.match-item{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.match-item select{border:1px solid var(--border);border-radius:8px;padding:4px 8px;font-family:'Nunito',sans-serif;font-size:0.85rem}
+
+@media(max-width:600px){
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .menu-grid{grid-template-columns:repeat(2,1fr)}
+  .fab-panel{width:calc(100vw - 32px);right:16px}
+  .myth-row{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- GLOBAL AMBIENT CANVAS — whole-page floating biology particles -->
+<canvas id="globalCanvas" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;"></canvas>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">OMNIGRID</div>
+  <div class="header-mid">Class 7 · Biology | Chapter 6: Adolescence</div>
+  <div class="header-right">
+    <div class="ch-badge">BIO</div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <canvas id="heroCanvas"></canvas>
+  <div class="hero-content">
+    <div class="chapter-pill">🌱 Class 7 · Biology · Chapter 6</div>
+    <div class="chapter-label-top">Adolescence</div>
+    <h1 class="hero-title"><span class="hero-colon">:</span> A Stage of<br>Growth and Change</h1>
+    <div class="hero-title-line"></div>
+    <p class="hero-sub">Explore the journey from childhood to adulthood — physically, emotionally &amp; socially.</p>
+    <canvas id="showcaseCanvas" width="560" height="110"></canvas>
+  </div>
+</section>
+
+<!-- MENU CARDS -->
+<section class="menu-section">
+  <div class="menu-grid">
+    <button class="menu-card mc1" onclick="openPanel('p1',this)"><span class="card-icon">📖</span>Read Chapter</button>
+    <button class="menu-card mc2" onclick="openPanel('p2',this)"><span class="card-icon">🃏</span>Chapter Summary</button>
+    <button class="menu-card mc3" onclick="openPanel('p3',this)"><span class="card-icon">🎯</span>Masterclass Quiz</button>
+    <button class="menu-card mc4" onclick="openPanel('p4',this)"><span class="card-icon">🏆</span>Olympiad Express</button>
+    <button class="menu-card mc5" onclick="openPanel('p5',this)"><span class="card-icon">🧠</span>Mind Map</button>
+    <button class="menu-card mc6" onclick="openPanel('p6',this)"><span class="card-icon">🎮</span>Learn &amp; Fun</button>
+    <button class="menu-card mc7" onclick="openPanel('p7',this)"><span class="card-icon">📊</span>My Report Card</button>
+    <button class="menu-card mc8" onclick="openPanel('p8',this)"><span class="card-icon">👨‍🏫</span>Ask Your Doubt</button>
+  </div>
+</section>
+
+<!-- PANELS -->
+<div class="panel-container">
+
+<!-- ===================== P1: READ CHAPTER ===================== -->
+<div id="p1" class="panel">
+  <h2 class="panel-title" style="padding-top:20px;color:var(--text)">📖 Read Chapter</h2>
+
+  <div class="chapter-read-wrapper">
+    <!-- Section Nav — styled as topic pills -->
+    <div class="sec-nav-enhanced" id="ch-sec-nav">
+      <button class="sec-btn-enhanced sec-btn-e1 active" onclick="showSecEnhanced('s1',this,0)">🌱 Topic 1: Adolescence &amp; Puberty</button>
+      <button class="sec-btn-enhanced sec-btn-e2" onclick="showSecEnhanced('s2',this,1)">🩸 Topic 2: Female Repro. System</button>
+      <button class="sec-btn-enhanced sec-btn-e3" onclick="showSecEnhanced('s3',this,2)">❤️ Topic 3: Emotional &amp; Behavioural</button>
+      <button class="sec-btn-enhanced sec-btn-e4" onclick="showSecEnhanced('s4',this,3)">🥗 Topic 4: Nutrition &amp; Hygiene</button>
+      <button class="sec-btn-enhanced sec-btn-e5" onclick="showSecEnhanced('s5',this,4)">🌐 Topic 5: Social Life &amp; Safety</button>
+    </div>
+    <!-- Spotlight colour bar -->
+    <div class="sec-spotlight" id="sec-spotlight" style="background:var(--t1)"></div>
+
+    <!-- S1: Introduction -->
+    <div id="s1" class="section-content-enhanced active topic-backdrop t1-backdrop">
+      <div class="sec-heading-enhanced">
+        <div class="sec-num-enhanced" style="background:var(--t1)">1</div>
+        <h3 class="sec-title-enhanced">Adolescence and Puberty</h3>
+      </div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t1)">1.1 What is Adolescence?</h4>
+      <p class="prose"><span class="kw" data-word="Adolescence" data-def="The period of human development between the ages of 10 and 19, during which a child transitions into an adult through physical, emotional, and behavioural changes." data-ex="A 13-year-old experiencing physical and emotional changes is in adolescence.">Adolescence</span> is the transformative stage of human development that bridges <strong>childhood and adulthood</strong>. It typically spans from <strong>age 10 to 19</strong> and involves physical, emotional, and behavioural changes. The word comes from Latin <em>'adolescere'</em> — <strong>'to grow up'</strong>.</p>
+      <div class="wc-callout wc-callout-mint"><strong>🔑 Key Definition:</strong> Adolescence is the period of human development between the ages of <strong>10 and 19</strong>, during which a child transitions into an adult. Growth during this stage is <em>individual</em> — changes do not happen at the same time for everyone.</div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t1)">1.2 Stages of Human Development</h4>
+      <p class="prose">Human life progresses through defined stages — infancy, childhood, adolescence, adulthood. Every individual moves through each stage at their own pace.</p>
+      <table class="wc-table">
+        <thead style="background:var(--t1)"><tr><th>Stage</th><th>Age Range</th><th>Key Features</th></tr></thead>
+        <tbody>
+          <tr><td>🍼 Infancy</td><td>0–2 yrs</td><td>Rapid physical growth, learning to walk/talk</td></tr>
+          <tr><td>🧒 Childhood</td><td>3–9 yrs</td><td>Learning, play, gradual development</td></tr>
+          <tr><td>🧑 <strong>Adolescence ← Our Focus</strong></td><td>10–19 yrs</td><td>Height spurt, hormones active, mood changes, voice change, body hair</td></tr>
+          <tr><td>👨 Adulthood</td><td>20+ yrs</td><td>Physical maturity, stabilisation, adult responsibilities</td></tr>
+        </tbody>
+      </table>
+
+      <h4 class="sketch-h4" style="border-color:var(--t1)">1.3 What is Puberty?</h4>
+      <p class="prose"><span class="kw" data-word="Puberty" data-def="The biological phase within adolescence when the body begins to develop and prepare for adulthood. Controlled by hormones produced by the endocrine system." data-ex="At puberty, the body starts producing sex hormones that cause visible physical changes.">Puberty</span> is the biological phase within adolescence when the body begins to develop and prepare for adulthood. It is controlled by <span class="kw" data-word="Hormones" data-def="Chemical messengers secreted by the endocrine glands. They regulate growth, development, reproduction, mood, and behaviour." data-ex="Testosterone is a hormone that triggers changes in boys during adolescence.">hormones</span> produced by the endocrine system. Key hormones include:</p>
+      <div class="wc-info-grid">
+        <div class="wc-info-card wc-card-sky"><h5>🔵 Testosterone</h5>Primary male sex hormone. Triggers voice change, facial hair, muscle growth and other changes in boys during puberty.</div>
+        <div class="wc-info-card wc-card-coral"><h5>🩷 Oestrogen &amp; Progesterone</h5>Primary female sex hormones. Control breast development, menstrual cycle, and other puberty changes in girls.</div>
+      </div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t1)">1.4 Structural Changes During Puberty</h4>
+      <p class="prose">The body undergoes visible changes called <strong>Secondary Sexual Characteristics</strong> — features that distinguish males and females but are <em>NOT directly related to reproduction</em>.</p>
+      <table class="wc-table">
+        <thead style="background:var(--t1)"><tr><th>Change</th><th>Boys</th><th>Girls</th><th>Both</th></tr></thead>
+        <tbody>
+          <tr><td>Increase in height &amp; weight</td><td>✔</td><td>✔</td><td>✔</td></tr>
+          <tr><td>Breast development</td><td>—</td><td>✔</td><td>—</td></tr>
+          <tr><td>Deepening of voice</td><td>✔ (marked)</td><td>✔ (slight)</td><td>—</td></tr>
+          <tr><td>Widening of hips</td><td>—</td><td>✔</td><td>—</td></tr>
+          <tr><td>Facial and chest hair</td><td>✔</td><td>—</td><td>—</td></tr>
+          <tr><td>Body hair (underarms, pubic)</td><td>✔</td><td>✔</td><td>✔</td></tr>
+          <tr><td>Acne and oily skin</td><td>✔</td><td>✔</td><td>✔</td></tr>
+          <tr><td>Muscle mass increase</td><td>✔ (pronounced)</td><td>✔</td><td>✔</td></tr>
+        </tbody>
+      </table>
+      <div class="wc-callout wc-callout-sky"><strong>📌 Primary vs Secondary Sexual Characteristics:</strong><br>
+      <strong>Primary:</strong> Directly involved in reproduction (e.g., testes → sperm, ovaries → eggs, onset of menstruation).<br>
+      <strong>Secondary:</strong> External signs of maturity NOT directly involved in reproduction (e.g., breast development, voice change, facial hair).</div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t1)">1.5 Voice Change and the Adam's Apple</h4>
+      <p class="prose">The <span class="kw" data-word="Larynx (Voice Box)" data-def="A structure in the throat that helps produce sound. It grows significantly during adolescence, especially in boys, causing the voice to deepen." data-ex="The Adam's Apple — the bump on a teenage boy's throat — is the growing larynx.">larynx (voice box)</span> grows during puberty, especially in boys, causing the voice to deepen. In boys the growing larynx creates a visible bulge called the <strong>Adam's Apple</strong>. Voice cracks and squeaky sounds during this period are completely normal. Girls also experience voice changes, but theirs are subtle due to slower larynx growth.</p>
+
+      <h4 class="sketch-h4" style="border-color:var(--t1)">1.6 Acne and Skin Changes</h4>
+      <p class="prose">About <strong>85% of teenagers</strong> experience acne. Hormones activate the <span class="kw" data-word="Sebaceous Glands" data-def="Oil-producing glands in the skin whose activity increases during puberty due to hormonal stimulation, leading to oily skin and pimples." data-ex="Increased sebaceous gland activity during puberty is why teens often get pimples.">sebaceous (oil) glands</span>, producing excess oil (sebum) that clogs pores, causing pimples. Good habits like washing the face twice daily, staying hydrated, and eating fruits help reduce acne. Remember: it is temporary and natural.</p>
+      <div class="wc-callout wc-callout-amber"><strong>⭐ Fun Fact:</strong> Adolescents can gain up to <strong>50% of their adult body weight</strong> during this single stage of life!</div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t1)">1.7 Myths vs Facts</h4>
+      <div class="wc-myth-grid">
+        <div class="wc-myth-row">
+          <div class="wc-myth-box myth"><strong>❌ Myth</strong>Only boys go through puberty.</div>
+          <div class="wc-myth-box fact"><strong>✅ Fact</strong>Both boys and girls go through puberty; the changes differ.</div>
+        </div>
+        <div class="wc-myth-row">
+          <div class="wc-myth-box myth"><strong>❌ Myth</strong>Pimples are caused by dirt.</div>
+          <div class="wc-myth-box fact"><strong>✅ Fact</strong>Pimples result from hormonal changes increasing oil production.</div>
+        </div>
+        <div class="wc-myth-row">
+          <div class="wc-myth-box myth"><strong>❌ Myth</strong>Everyone develops at the same time.</div>
+          <div class="wc-myth-box fact"><strong>✅ Fact</strong>Puberty timing varies — earlier or later is equally normal.</div>
+        </div>
+        <div class="wc-myth-row">
+          <div class="wc-myth-box myth"><strong>❌ Myth</strong>Mood swings mean something is wrong.</div>
+          <div class="wc-myth-box fact"><strong>✅ Fact</strong>Mood swings are a common, normal effect of hormonal fluctuations.</div>
+        </div>
+      </div>
+
+      <div class="wc-mcq-block">
+        <h4 style="color:var(--t1)">📝 MCQs — Topic 1: Adolescence and Puberty</h4>
+        <div id="mcq-s1"></div>
+      </div>
+    </div>
+
+    <!-- S2: Female Reproductive System & Menstrual Cycle -->
+    <div id="s2" class="section-content-enhanced topic-backdrop t2-backdrop">
+      <div class="sec-heading-enhanced">
+        <div class="sec-num-enhanced" style="background:var(--t2)">2</div>
+        <h3 class="sec-title-enhanced">Female Reproductive System &amp; Menstrual Cycle</h3>
+      </div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t2)">2.1 The Female Reproductive System</h4>
+      <p class="prose">The <span class="kw" data-word="Female Reproductive System" data-def="A group of internal organs in the female body that work together to enable reproduction. Becomes fully functional during puberty." data-ex="The ovaries, fallopian tubes, uterus, and vagina together form the female reproductive system.">female reproductive system</span> is a group of internal organs that work together to enable reproduction. These organs become fully active during puberty.</p>
+      <table class="wc-table">
+        <thead style="background:var(--t2)"><tr><th>Organ</th><th>Function</th></tr></thead>
+        <tbody>
+          <tr><td>🥚 Ovaries (2)</td><td>Store and release eggs (ova); produce estrogen and progesterone.</td></tr>
+          <tr><td>🔀 Fallopian Tubes (2)</td><td>Carry the egg from the ovary to the uterus. Fertilisation occurs here.</td></tr>
+          <tr><td>🏠 Uterus</td><td>Muscular organ where a fertilised egg implants and a baby develops.</td></tr>
+          <tr><td>🔗 Vagina</td><td>Birth canal; pathway for menstrual flow out of the body.</td></tr>
+        </tbody>
+      </table>
+      <div class="wc-callout wc-callout-coral"><strong>⭐ Fun Fact:</strong> Girls are born with all the eggs they will ever have — about <strong>1 to 2 million</strong>! By puberty, around <strong>3–4 lakh</strong> remain.</div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t2)">2.2 The Menstrual Cycle</h4>
+      <p class="prose">The <span class="kw" data-word="Menstrual Cycle" data-def="A natural, recurring monthly process (28–30 days) regulated by hormones that prepares the female body for the possibility of pregnancy." data-ex="The menstrual cycle begins at menarche (first period) and ends at menopause.">menstrual cycle</span> is a natural, recurring monthly process regulated by hormones (estrogen and progesterone). It prepares the female body for the possibility of pregnancy. It lasts approximately <strong>28–30 days</strong>, though this varies.</p>
+      <table class="wc-table">
+        <thead style="background:var(--t2)"><tr><th>Phase</th><th>Days</th><th>What Happens</th></tr></thead>
+        <tbody>
+          <tr><td>🌱 Follicular Phase</td><td>Day 1–13</td><td>Egg matures in ovary; uterine lining begins thickening.</td></tr>
+          <tr><td>🥚 Ovulation</td><td>Day 14</td><td>Mature egg released from ovary — peak fertility phase.</td></tr>
+          <tr><td>🏠 Luteal Phase</td><td>Day 15–28</td><td>Lining continues to thicken; body prepares for possible pregnancy.</td></tr>
+          <tr><td>🩸 Menstruation</td><td>Day 1–5 (if no fertilisation)</td><td>Uterine lining sheds and flows out through the vagina.</td></tr>
+        </tbody>
+      </table>
+
+      <h4 class="sketch-h4" style="border-color:var(--t2)">2.3 What is Menstruation?</h4>
+      <p class="prose"><span class="kw" data-word="Menstruation" data-def="The monthly shedding of the uterine lining through the vagina when pregnancy has not occurred. Lasts 3–7 days. Normal, healthy, and natural." data-ex="A girl's first menstruation (menarche) usually occurs between ages 10–14.">Menstruation</span> is the monthly shedding of the uterine lining through the vagina when pregnancy has not occurred. It is normal, healthy, and natural.</p>
+      <div class="wc-info-grid">
+        <div class="wc-info-card wc-card-coral"><h5>⏱ Duration</h5>3–7 days per cycle.</div>
+        <div class="wc-info-card wc-card-sky"><h5>🗓 Frequency</h5>Approximately every 28 days (varies individually).</div>
+        <div class="wc-info-card wc-card-mint"><h5>💆 Common Experiences</h5>Mild cramps, mood changes, tiredness, or food cravings — all normal.</div>
+        <div class="wc-info-card wc-card-lavender"><h5>📌 Key Terms</h5><strong>Menarche</strong> — first period. <strong>Menopause</strong> — permanent cessation, around age 45–50.</div>
+      </div>
+      <div class="wc-callout wc-callout-coral"><strong>🌸 Remember:</strong> Menstruation is <em>NOT a disease</em>, NOT impure, NOT something to be ashamed of. It is a healthy biological process.</div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t2)">2.4 Menstrual Hygiene</h4>
+      <table class="wc-table">
+        <thead style="background:var(--t2)"><tr><th>Practice</th><th>Why It Matters</th></tr></thead>
+        <tbody>
+          <tr><td>Change pads every <strong>4–6 hours</strong></td><td>Prevents bacterial growth, odour, rashes, and infections</td></tr>
+          <tr><td>Wrap &amp; dispose pads properly</td><td>Protects sanitation — never flush pads</td></tr>
+          <tr><td>Wash hands before &amp; after</td><td>Prevents infection spread</td></tr>
+          <tr><td>Bathing during periods</td><td>SAFE and important for hygiene and comfort</td></tr>
+          <tr><td>Sun-dry cloth pads</td><td>Kills bacteria before reuse</td></tr>
+        </tbody>
+      </table>
+      <div class="wc-callout wc-callout-mint"><strong>🌍 Eco Fact:</strong> Biodegradable pads decompose in <strong>6 months</strong>, while regular plastic-backed pads take <strong>500–800 years!</strong></div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t2)">2.5 Busting Menstrual Myths</h4>
+      <div class="wc-myth-grid">
+        <div class="wc-myth-row">
+          <div class="wc-myth-box myth"><strong>❌ Myth</strong>Girls cannot go to temple/kitchen during periods.</div>
+          <div class="wc-myth-box fact"><strong>✅ Fact</strong>Menstruation is a natural process; girls can continue all normal activities.</div>
+        </div>
+        <div class="wc-myth-row">
+          <div class="wc-myth-box myth"><strong>❌ Myth</strong>Menstrual blood is dirty or impure.</div>
+          <div class="wc-myth-box fact"><strong>✅ Fact</strong>Menstrual blood is the normal shedding of the uterine lining — not toxic.</div>
+        </div>
+        <div class="wc-myth-row">
+          <div class="wc-myth-box myth"><strong>❌ Myth</strong>Bathing during periods is harmful.</div>
+          <div class="wc-myth-box fact"><strong>✅ Fact</strong>Bathing is safe and important for hygiene and comfort during periods.</div>
+        </div>
+        <div class="wc-myth-row">
+          <div class="wc-myth-box myth"><strong>❌ Myth</strong>Only girls need to learn about menstruation.</div>
+          <div class="wc-myth-box fact"><strong>✅ Fact</strong>Everyone should understand it to build empathy and respect.</div>
+        </div>
+      </div>
+
+      <!-- Menopause — inserted here per content flow -->
+      <div class="wc-callout wc-callout-coral" style="margin-top:16px">
+        <strong>🛑 Menopause</strong> — Permanent stoppage of menstruation, around ages <strong>45–50</strong>. This marks the end of a woman's reproductive years.<br><br>
+        💡 <strong>Did You Know?</strong> An average girl menstruates about <strong>450 times</strong> in her lifetime — from menarche (first period, ~age 10–14) to menopause (~age 45–50).
+      </div>
+
+      <div class="wc-mcq-block">
+        <h4 style="color:var(--t2)">📝 MCQs — Topic 2: Female Reproductive System &amp; Menstrual Cycle</h4>
+        <div id="mcq-s2"></div>
+      </div>
+    </div>
+    <div id="s3" class="section-content-enhanced topic-backdrop t3-backdrop">
+      <div class="sec-heading-enhanced">
+        <div class="sec-num-enhanced" style="background:var(--t3)">3</div>
+        <h3 class="sec-title-enhanced">Emotional and Behavioural Changes</h3>
+      </div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t3)">3.1 Why Do Emotional Changes Happen?</h4>
+      <p class="prose">During adolescence, hormones affect the brain's emotional centres. The emotional part of the brain (<strong>amygdala</strong>) develops <strong>faster</strong> than the logical part (<strong>prefrontal cortex</strong>). This is why teens may react more emotionally and less logically — it's completely natural!</p>
+      <div class="wc-callout wc-callout-lavender"><strong>🧠 Fun Fact:</strong> Emotional intensity can be up to <strong>20% higher</strong> in adolescents than adults. Teen brains are literally wired to feel things more strongly!</div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t3)">3.2 Common Emotional Changes</h4>
+      <table class="wc-table">
+        <thead style="background:var(--t3)"><tr><th>Emotion</th><th>Example Situation</th></tr></thead>
+        <tbody>
+          <tr><td>Mood swings</td><td>Feeling happy one moment and upset the next without a clear reason</td></tr>
+          <tr><td>Irritation</td><td>A friend doesn't reply to a message quickly enough</td></tr>
+          <tr><td>Anxiety</td><td>Nervousness before speaking in front of the class</td></tr>
+          <tr><td>Excitement</td><td>Sudden unexplained good mood</td></tr>
+          <tr><td>Sadness</td><td>Feeling left out from a group</td></tr>
+          <tr><td>Self-doubt</td><td>Wondering if you're good enough</td></tr>
+        </tbody>
+      </table>
+      <div class="wc-callout wc-callout-coral"><strong>❤️ Remember:</strong> These emotional changes are <em>normal and natural</em>. Every emotion is valid — what matters is <strong>how we respond</strong> to them.</div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t3)">3.3 Emotional → Behavioural Changes</h4>
+      <p class="prose">Emotions directly influence behaviour. The pattern is: <strong>Emotion → Decision → Behaviour</strong>.</p>
+      <div class="wc-callout wc-callout-mint"><strong>✅ Healthy response:</strong> Feeling Angry → Take a deep breath → Talk calmly<br><br>
+      <strong>⚠️ Impulsive response:</strong> Feeling Angry → React immediately → Argument</div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t3)">3.4 Common Behavioural Changes</h4>
+      <div class="wc-info-grid">
+        <div class="wc-info-card wc-card-lavender"><h5>🔍 Seeking Independence</h5>Wanting to make own choices and decisions.</div>
+        <div class="wc-info-card wc-card-sky"><h5>⚡ Risk-Taking</h5>Trying new or challenging things — sometimes without thinking.</div>
+        <div class="wc-info-card wc-card-coral"><h5>💬 Increased Sensitivity</h5>Caring more about others' opinions; feeling understood or misunderstood.</div>
+        <div class="wc-info-card wc-card-mint"><h5>🤝 Empathy</h5>Deeper emotional connections and desire to help friends.</div>
+      </div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t3)">3.5 Healthy Ways to Manage Emotions</h4>
+      <table class="wc-table">
+        <thead style="background:var(--t3)"><tr><th>Coping Strategy</th><th>Why It Helps</th></tr></thead>
+        <tbody>
+          <tr><td>🎨 Art / Music / Dance</td><td>Releases emotions safely through creative expression</td></tr>
+          <tr><td>⚽ Sports / Exercise</td><td>Releases endorphins — natural "happy hormones"</td></tr>
+          <tr><td>📓 Journaling</td><td>Increases self-awareness and emotional understanding</td></tr>
+          <tr><td>💬 Talking to someone</td><td>Helps process feelings; trusted adults provide guidance</td></tr>
+          <tr><td>🧘 Deep breathing / Yoga</td><td>Calms the nervous system and reduces anxiety</td></tr>
+        </tbody>
+      </table>
+
+      <h4 class="sketch-h4" style="border-color:var(--t3)">3.6 Myths &amp; Facts</h4>
+      <div class="wc-myth-grid">
+        <div class="wc-myth-row">
+          <div class="wc-myth-box myth"><strong>🚫 Myth</strong>Mood swings mean something is wrong with me.</div>
+          <div class="wc-myth-box fact"><strong>✅ Fact</strong>Mood swings are a normal part of adolescence due to hormonal changes.</div>
+        </div>
+        <div class="wc-myth-row">
+          <div class="wc-myth-box myth"><strong>🚫 Myth</strong>Boys don't experience emotional changes like girls.</div>
+          <div class="wc-myth-box fact"><strong>✅ Fact</strong>All adolescents experience emotional changes, regardless of gender.</div>
+        </div>
+        <div class="wc-myth-row">
+          <div class="wc-myth-box myth"><strong>🚫 Myth</strong>Being emotional makes you weak.</div>
+          <div class="wc-myth-box fact"><strong>✅ Fact</strong>Understanding and managing emotions is a sign of strength and maturity.</div>
+        </div>
+      </div>
+
+      <div class="wc-mcq-block">
+        <h4 style="color:var(--t3)">📝 MCQs — Topic 3: Emotional and Behavioural Changes</h4>
+        <div id="mcq-s3"></div>
+      </div>
+    </div>
+
+    <!-- S4: Nutrition, Hygiene and Physical Activity -->
+    <div id="s4" class="section-content-enhanced topic-backdrop t4-backdrop">
+      <div class="sec-heading-enhanced">
+        <div class="sec-num-enhanced" style="background:var(--t4)">4</div>
+        <h3 class="sec-title-enhanced">Nutrition, Hygiene and Physical Activity</h3>
+      </div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t4)">4.1 Why Adolescents Need More Nutrition</h4>
+      <p class="prose">Adolescence is the <strong>second-fastest growth phase</strong> in life. Bones lengthen, muscles develop, the brain grows, and organs mature. This demands significantly more energy and specific nutrients than childhood.</p>
+      <div class="wc-callout wc-callout-amber"><strong>🥗 What Is a Balanced Diet?</strong><br>A balanced diet contains all six nutrient groups in right proportions: <strong>Carbohydrates</strong> (energy) • <strong>Proteins</strong> (growth) • <strong>Fats</strong> (stored energy) • <strong>Vitamins &amp; Minerals</strong> (immunity, bones, blood) • <strong>Water</strong> (digestion &amp; hydration)</div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t4)">4.2 Key Nutrients for Adolescent Growth</h4>
+      <table class="wc-table">
+        <thead style="background:var(--t4)"><tr><th>Nutrient</th><th>Function</th><th>Food Sources</th></tr></thead>
+        <tbody>
+          <tr><td>🥛 Proteins</td><td>Build muscles, repair tissues</td><td>Milk, dal, eggs, paneer, pulses</td></tr>
+          <tr><td>🦴 Calcium</td><td>Strengthen bones and teeth</td><td>Milk, curd, ragi, cheese</td></tr>
+          <tr><td>🥬 Iron</td><td>Produce haemoglobin; prevent anaemia</td><td>Spinach, jaggery, dates, lentils</td></tr>
+          <tr><td>🥕 Vitamin A</td><td>Eyes, skin, immunity</td><td>Carrots, papaya, mango</td></tr>
+          <tr><td>☀️ Vitamin D &amp; C</td><td>Bones (D); immunity &amp; healing (C)</td><td>Sunlight (D); lemon, amla (C)</td></tr>
+        </tbody>
+      </table>
+      <div class="wc-callout wc-callout-amber"><strong>⭐ Fun Fact:</strong> Adolescents experience the second-fastest growth phase — only infancy is faster! Iron is especially important for girls to compensate for blood loss during menstruation.</div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t4)">4.3 Personal Hygiene</h4>
+      <p class="prose">Sweat and oil glands become more active during adolescence. Regular hygiene prevents infections, body odour, and skin problems — and builds self-confidence.</p>
+      <div class="wc-info-grid">
+        <div class="wc-info-card wc-card-amber"><h5>🛁 Bathe Daily</h5>Removes sweat, bacteria, and dead skin cells. Especially after exercise.</div>
+        <div class="wc-info-card wc-card-sky"><h5>🪥 Brush Twice Daily</h5>Prevents cavities, bad breath, and gum disease.</div>
+        <div class="wc-info-card wc-card-coral"><h5>🧼 Wash Face Regularly</h5>Clears excess oil and reduces acne from sebaceous glands.</div>
+        <div class="wc-info-card wc-card-mint"><h5>🙌 Wash Hands</h5>Before meals and after toilet. Stops spread of bacteria and viruses.</div>
+        <div class="wc-info-card wc-card-lavender"><h5>👗 Clean Clothes</h5>Prevents fungal infections. Wear breathable fabrics.</div>
+        <div class="wc-info-card wc-card-amber"><h5>💅 Trim Nails</h5>Prevents dirt accumulation and infection buildup under nails.</div>
+      </div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t4)">4.4 Physical Activity</h4>
+      <p class="prose">Exercise releases <span class="kw" data-word="Endorphins" data-def="Natural chemicals released by the brain during physical activity, often called 'happy hormones' as they improve mood and reduce stress." data-ex="After a 30-minute run, you feel better because your brain releases endorphins.">endorphins</span> — the body's natural mood-boosting chemicals. Regular physical activity strengthens bones and muscles, improves sleep, sharpens concentration, and reduces stress.</p>
+      <div class="wc-info-grid">
+        <div class="wc-info-card wc-card-mint"><h5>⚽ Sports &amp; Dance</h5>Dancing, skipping, football, cycling — all boost endorphins.</div>
+        <div class="wc-info-card wc-card-sky"><h5>🧘 Yoga</h5>Calms the nervous system; great for stress management.</div>
+        <div class="wc-info-card wc-card-amber"><h5>🚶 Daily Walk</h5>Even 30 minutes daily improves brain function and academic focus.</div>
+      </div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t4)">4.5 Say NO to Harmful Substances</h4>
+      <p class="prose">Gutka, tobacco, alcohol, and drugs severely damage the developing adolescent body. The still-developing brain makes even one attempt potentially addictive.</p>
+      <table class="wc-table">
+        <thead style="background:var(--t4)"><tr><th>Substance</th><th>Harmful Effects</th></tr></thead>
+        <tbody>
+          <tr><td>🟤 Gutka / Tobacco (chewing)</td><td>Mouth cancer, tooth loss, bleeding gums, addiction</td></tr>
+          <tr><td>🚬 Cigarettes / Beedis</td><td>Lung damage, chronic cough, heart disease, lung cancer</td></tr>
+          <tr><td>🍺 Alcohol</td><td>Liver damage, memory loss, impaired judgment, addiction</td></tr>
+          <tr><td>💊 Illegal drugs</td><td>Brain &amp; organ damage, rapid and severe addiction</td></tr>
+        </tbody>
+      </table>
+      <div class="wc-callout wc-callout-coral"><strong>💡 Saying NO is a sign of STRENGTH, not weakness!</strong> The <strong>Nasha Mukt Bharat Abhiyaan</strong> is a national campaign preventing substance abuse. National De-addiction Helpline: <strong>14446</strong></div>
+
+      <div class="wc-mcq-block">
+        <h4 style="color:var(--t4)">📝 MCQs — Topic 4: Nutrition, Hygiene and Physical Activity</h4>
+        <div id="mcq-s4"></div>
+      </div>
+    </div>
+
+    <!-- S5: Social Life, Online Safety & Healthy Choices -->
+    <div id="s5" class="section-content-enhanced topic-backdrop t5-backdrop">
+      <div class="sec-heading-enhanced">
+        <div class="sec-num-enhanced" style="background:var(--t5)">5</div>
+        <h3 class="sec-title-enhanced">Social Life, Online Safety &amp; Healthy Choices</h3>
+      </div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t5)">5.1 Building a Balanced Social Life</h4>
+      <p class="prose">Adolescence brings growing social awareness. A balanced social life means being kind, respectful, and responsible in person and online. Building trust, showing empathy, and celebrating differences are hallmarks of healthy relationships.</p>
+      <div class="wc-info-grid">
+        <div class="wc-info-card wc-card-sky"><h5>🤝 Empathy &amp; Respect</h5>Treat everyone with empathy — every interaction matters. Support peers who are struggling emotionally.</div>
+        <div class="wc-info-card wc-card-mint"><h5>🌱 Accept Differences</h5>Avoid comparing yourself to others — everyone grows at their own pace.</div>
+        <div class="wc-info-card wc-card-lavender"><h5>💬 Build Trust</h5>Trust is built through honesty, kindness, and consistency in relationships.</div>
+      </div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t5)">5.2 Responsible Social Media Use</h4>
+      <p class="prose">Social media connects and creates, but carries risks if used carelessly. The same respect required in face-to-face interactions applies online.</p>
+      <table class="wc-table">
+        <thead style="background:var(--t5)"><tr><th>✅ DO</th><th>❌ DON'T</th></tr></thead>
+        <tbody>
+          <tr><td>Ask before tagging someone's photo</td><td>Share others' photos without asking</td></tr>
+          <tr><td>Keep passwords private &amp; secure</td><td>Accept or use someone else's password</td></tr>
+          <tr><td>Report bullying or harmful content</td><td>Forward fake news or hurtful jokes</td></tr>
+          <tr><td>Use kind, respectful language</td><td>Troll, tease or exclude others online</td></tr>
+          <tr><td>Think before you post or share</td><td>Overshare private info or location</td></tr>
+        </tbody>
+      </table>
+
+      <h4 class="sketch-h4" style="border-color:var(--t5)">5.3 Cyberbullying: Spot It, Stop It</h4>
+      <p class="prose"><span class="kw" data-word="Cyberbullying" data-def="The use of digital technology to hurt, tease, threaten, or humiliate a person. Just as harmful as physical bullying." data-ex="Sending repeated mean messages online, spreading rumours, or sharing photos without permission are forms of cyberbullying.">Cyberbullying</span> uses digital technology to hurt, tease, threaten, or humiliate a person. It includes mean messages, spreading rumours, sharing photos without permission, and deliberate online exclusion. It is just as harmful as physical bullying.</p>
+      <div class="wc-callout wc-callout-sky"><strong>🛑 What To Do:</strong><br>
+      1. Do NOT retaliate — take a <strong>screenshot</strong> as evidence.<br>
+      2. <strong>Block</strong> the person causing harm.<br>
+      3. Tell a <strong>trusted adult</strong> — parent, teacher, or school counsellor.<br>
+      4. Remember: It is <strong>NOT your fault</strong>. You are <strong>NOT alone</strong>.</div>
+
+      <h4 class="sketch-h4" style="border-color:var(--t5)">5.4 Saying NO to Harmful Substances</h4>
+      <p class="prose">Curiosity and peer pressure make adolescents vulnerable to harmful substances. Understanding the risks is your best defence. The still-developing brain makes even one attempt potentially addictive.</p>
+      <table class="wc-table">
+        <thead style="background:var(--t5)"><tr><th>Substance</th><th>Effects on the Body</th></tr></thead>
+        <tbody>
+          <tr><td>🟤 Gutka / Tobacco (chewing)</td><td>Mouth cancer, tooth loss, bleeding gums, addiction</td></tr>
+          <tr><td>🚬 Cigarettes / Beedis</td><td>Lung damage, chronic cough, heart disease, lung cancer</td></tr>
+          <tr><td>🍺 Alcohol</td><td>Liver damage, memory loss, impaired judgment, addiction</td></tr>
+          <tr><td>💊 Illegal drugs</td><td>Brain &amp; organ damage, rapid and severe addiction</td></tr>
+        </tbody>
+      </table>
+      <div class="wc-callout wc-callout-coral"><strong>🇮🇳 Government Support:</strong> The <strong>Nasha Mukt Bharat Abhiyaan</strong> is a national campaign preventing substance abuse among young people. National De-addiction Helpline: <strong>14446</strong> — You are never alone in seeking help. Saying NO is a sign of <em>STRENGTH</em>!</div>
+
+      <div class="wc-mcq-block">
+        <h4 style="color:var(--t5)">📝 MCQs — Topic 5: Social Life, Online Safety &amp; Healthy Choices</h4>
+        <div id="mcq-s5"></div>
+      </div>
+
+      <!-- Reflection Questions — Topic 5 -->
+      <div class="wc-callout wc-callout-sky" style="margin-top:24px">
+        <strong style="font-size:1rem;font-family:'Baloo 2',sans-serif;">✍️ Reflection Questions</strong>
+        <ol style="margin-top:10px;padding-left:20px;line-height:2;font-size:0.9rem">
+          <li>What are three changes you have noticed in yourself or others as adolescence begins?</li>
+          <li>How do emotions influence the choices you make in everyday life?</li>
+          <li>What is one healthy habit you can commit to starting this week? How will you make sure you follow it?</li>
+          <li>If a classmate was spreading myths about menstruation, how would you respond and educate them?</li>
+          <li>What would you do if someone you knew was being cyberbullied? Who would you inform and why?</li>
+        </ol>
+      </div>
+    </div>
+
+    <!-- Chapter Summary removed — full flashcard summary available in the Chapter Summary tab -->
+
+    <!-- Progress dots at bottom -->
+    <div class="ch-progress-dots" id="ch-progress-dots">
+      <div class="ch-dot active" style="background:var(--t1)" onclick="showSecByIdx(0)"></div>
+      <div class="ch-dot" style="background:var(--t2)" onclick="showSecByIdx(1)"></div>
+      <div class="ch-dot" style="background:var(--t3)" onclick="showSecByIdx(2)"></div>
+      <div class="ch-dot" style="background:var(--t4)" onclick="showSecByIdx(3)"></div>
+      <div class="ch-dot" style="background:var(--t5)" onclick="showSecByIdx(4)"></div>
+    </div>
+    <div style="height:20px"></div>
+  </div><!-- end chapter-read-wrapper -->
+</div>
+
+<!-- ===================== P2: CHAPTER SUMMARY — FLASHCARDS ===================== -->
+<div id="p2" class="panel">
+  <h2 class="panel-title" style="color:var(--text)">🃏 Chapter Summary</h2>
+  <div class="summary-intro" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+    <div>
+      <strong style="font-family:'Baloo 2',sans-serif;color:var(--t2);font-size:1.1rem">✦ Flip to Discover!</strong>
+      <p style="font-size:0.85rem;color:var(--text-muted);margin-top:3px">Tap any card to flip and reveal. Colour border = topic.</p>
+    </div>
+    <button onclick="shuffleFlashcards()" style="background:linear-gradient(135deg,var(--primary),var(--pink));color:#fff;border:none;border-radius:20px;padding:8px 18px;font-family:'Baloo 2',sans-serif;font-weight:700;font-size:0.82rem;cursor:pointer;">🔀 Shuffle</button>
+  </div>
+  <div class="fc-wc-grid" id="flashcard-grid"></div>
+</div>
+
+<!-- ===================== P3: MASTERCLASS QUIZ ===================== -->
+<div id="p3" class="panel">
+  <h2 class="panel-title">🎯 Masterclass Quiz</h2>
+  <p class="prose" style="margin-bottom:16px">Questions from your Masterclass sessions. Test your understanding of all key concepts!</p>
+  <div id="quiz-area"></div>
+</div>
+
+<!-- ===================== P4: OLYMPIAD EXPRESS ===================== -->
+<div id="p4" class="panel">
+  <h2 class="panel-title">🏆 Olympiad Express</h2>
+  <p class="prose" style="margin-bottom:16px">High-level, reasoning-based questions to sharpen your competitive exam skills. These include assertion-reasoning, case-based, and application questions.</p>
+  <div id="olympiad-area"></div>
+</div>
+
+<!-- ===================== P5: MIND MAP ===================== -->
+<div id="p5" class="panel">
+  <h2 class="panel-title">🧠 Mind Map</h2>
+  <p class="prose" style="margin-bottom:12px">An interactive visual overview of the entire chapter. All key ideas connected at a glance!</p>
+  <div style="overflow-x:auto">
+    <svg id="mindmap-svg" viewBox="0 0 900 640" xmlns="http://www.w3.org/2000/svg" style="min-width:700px"></svg>
+  </div>
+</div>
+
+<!-- ===================== P6: LEARN & FUN ACTIVITIES ===================== -->
+<div id="p6" class="panel">
+  <h2 class="panel-title">🎮 Learn &amp; Fun Activities</h2>
+  <div class="activity-grid" id="activities-grid"></div>
+</div>
+
+<!-- ===================== P7: REPORT CARD ===================== -->
+<div id="p7" class="panel">
+  <h2 class="panel-title">📊 My Report Card</h2>
+  <div class="report-hero">
+    <div style="font-size:2.5rem">🧑‍🎓</div>
+    <h3 style="font-family:'Baloo 2',sans-serif;font-size:1.3rem;margin:8px 0 4px">My Learning Report Card</h3>
+    <p style="font-size:0.85rem;opacity:0.9">Adolescence: A Stage of Growth and Change</p>
+    <div id="grade-badge" class="grade-badge" style="background:rgba(255,255,255,0.2)">A+</div>
+  </div>
+  <div class="stats-grid">
+    <div class="stat-card"><div class="stat-val" id="stat-total">0</div><div class="stat-label">Total Questions</div></div>
+    <div class="stat-card"><div class="stat-val" id="stat-correct" style="color:var(--green)">0</div><div class="stat-label">Correct ✅</div></div>
+    <div class="stat-card"><div class="stat-val" id="stat-wrong" style="color:#EF4444">0</div><div class="stat-label">Wrong ❌</div></div>
+    <div class="stat-card"><div class="stat-val" id="stat-pct" style="color:var(--accent)">0%</div><div class="stat-label">Score %</div></div>
+    <div class="stat-card"><div class="stat-val" id="stat-sec" style="color:var(--blue)">0</div><div class="stat-label">Sections Visited</div></div>
+    <div class="stat-card"><div class="stat-val" id="stat-act" style="color:var(--pink)">0</div><div class="stat-label">Activities Done</div></div>
+  </div>
+  <h4 style="font-family:'Baloo 2',sans-serif;margin-bottom:12px">Topic-wise Performance</h4>
+  <div id="topic-bars"></div>
+  <h4 style="font-family:'Baloo 2',sans-serif;margin:16px 0 8px">Strong Topics 💪</h4>
+  <div class="topic-tags" id="strong-tags"></div>
+  <h4 style="font-family:'Baloo 2',sans-serif;margin-bottom:8px">Needs More Practice 📚</h4>
+  <div class="topic-tags" id="weak-tags"></div>
+  <div class="callout" id="teacher-recommendation" style="margin-top:16px"><strong>👨‍🏫 Teacher says:</strong> Keep exploring and learning! You're doing great!</div>
+  <div style="display:flex;gap:10px;margin-top:16px">
+    <button onclick="updateReport()" class="act-btn">🔄 Refresh</button>
+    <button onclick="resetProgress()" class="act-btn" style="background:linear-gradient(135deg,#EF4444,#F87171)">🗑️ Reset</button>
+  </div>
+</div>
+
+<!-- ===================== P8: ASK YOUR DOUBT ===================== -->
+<div id="p8" class="panel">
+  <h2 class="panel-title">👨‍🏫 Ask Your Doubt</h2>
+  <div class="chat-box">
+    <div class="chat-header">
+      <h3 style="font-family:'Baloo 2',sans-serif;font-size:1.05rem">💬 Biology AI Tutor — Adolescence Specialist</h3>
+      <p style="font-size:0.78rem;opacity:0.85">Ask anything about Adolescence — powered by Claude AI</p>
+    </div>
+    <div class="chat-msgs" id="ch-msgs">
+      <div class="msg bot">👋 Namaste! I'm your Biology AI Tutor. Ask me <strong>anything about Adolescence</strong> — from hormones to menstrual hygiene to healthy habits! I'll explain it clearly. 😊</div>
+    </div>
+    <div class="chat-typing" id="ch-typing">Tutor is thinking...</div>
+    <div class="chat-suggestions">
+      <button class="sug-btn" onclick="sendMsg('What is adolescence and when does it occur?')">What is adolescence?</button>
+      <button class="sug-btn" onclick="sendMsg('What are secondary sexual characteristics?')">Secondary sexual characteristics?</button>
+      <button class="sug-btn" onclick="sendMsg('Explain the 4 phases of the menstrual cycle')">Menstrual cycle phases</button>
+      <button class="sug-btn" onclick="sendMsg('Why do pimples appear during adolescence?')">Why do pimples appear?</button>
+      <button class="sug-btn" onclick="sendMsg('What is the difference between menarche and menopause?')">Menarche vs Menopause</button>
+    </div>
+    <div class="chat-input-row">
+      <input class="chat-input" id="ch-input" placeholder="Type your question here..." onkeydown="if(event.key==='Enter')sendMsg()">
+      <button class="mic-btn" onclick="startMic('ch-input')" title="Voice input">🎤</button>
+      <button class="send-btn" onclick="sendMsg()">➤</button>
+    </div>
+  </div>
+</div>
+
+</div><!-- end panel-container -->
+
+<!-- FAB -->
+<button class="fab" onclick="toggleFab()" title="Quick Ask">🤖</button>
+<div class="fab-panel" id="fab-panel">
+  <div class="chat-header" style="background:linear-gradient(135deg,var(--primary),var(--pink))">
+    <h3 style="font-family:'Baloo 2',sans-serif;font-size:0.95rem">🤖 Quick Ask — Biology Tutor</h3>
+    <p style="font-size:0.72rem;opacity:0.85">Ask anything from Class 7 Biology</p>
+  </div>
+  <div class="chat-msgs" id="fab-msgs" style="height:250px">
+    <div class="msg bot">Hi! I'm your Biology AI Tutor. Ask me any question! 😊</div>
+  </div>
+  <div class="chat-typing" id="fab-typing">Thinking...</div>
+  <div class="chat-input-row">
+    <input class="chat-input" id="fab-input" placeholder="Ask a quick question..." onkeydown="if(event.key==='Enter')sendFabMsg()">
+    <button class="mic-btn" onclick="startMic('fab-input')">🎤</button>
+    <button class="send-btn" onclick="sendFabMsg()">➤</button>
+  </div>
+</div>
+
+<!-- KW POPUP -->
+<div class="kw-popup" id="kw-popup">
+  <div class="kw-title" id="kw-title"></div>
+  <div class="kw-def" id="kw-def"></div>
+  <div class="kw-ex" id="kw-ex"></div>
+</div>
+
+<!-- TTS POPUP -->
+<div class="tts-popup" id="tts-popup">
+  <span>🔊</span>
+  <button class="tts-btn" onclick="speakSelection('en')">🇬🇧 EN</button>
+  <button class="tts-btn" onclick="speakSelection('hi')">🇮🇳 HI</button>
+  <select class="tts-speed" id="tts-speed">
+    <option value="0.75">0.75×</option>
+    <option value="1" selected>1×</option>
+    <option value="1.25">1.25×</option>
+  </select>
+  <button class="tts-btn" onclick="document.getElementById('tts-popup').classList.remove('show')">✕</button>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ======================== PROGRESS ========================
+const progress={questions:{total:0,correct:0,byTopic:{}},sectionsVisited:new Set(),activitiesDone:0};
+function trackQ(topic,correct){
+  progress.questions.total++;
+  if(correct)progress.questions.correct++;
+  if(!progress.questions.byTopic[topic])progress.questions.byTopic[topic]={total:0,correct:0};
+  progress.questions.byTopic[topic].total++;
+  if(correct)progress.questions.byTopic[topic].correct++;
+}
+function trackSection(id){progress.sectionsVisited.add(id)}
+function trackActivity(){progress.activitiesDone++}
+
+
+// ======================== AUDIO / SOUND EFFECTS ========================
+const audioCtx=(function(){try{return new(window.AudioContext||window.webkitAudioContext)();}catch(e){return null;}})();
+
+// ===== SOUND EFFECTS =====
+function playSoundClick(){
+  if(!audioCtx)return;
+  try{
+    const o=audioCtx.createOscillator();
+    const g=audioCtx.createGain();
+    o.connect(g);g.connect(audioCtx.destination);
+    o.frequency.setValueAtTime(520,audioCtx.currentTime);
+    o.frequency.exponentialRampToValueAtTime(680,audioCtx.currentTime+0.08);
+    g.gain.setValueAtTime(0.12,audioCtx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001,audioCtx.currentTime+0.15);
+    o.start();o.stop(audioCtx.currentTime+0.15);
+  }catch(e){}
+}
+
+function playSoundFlip(){
+  if(!audioCtx)return;
+  try{
+    const o=audioCtx.createOscillator();
+    const g=audioCtx.createGain();
+    o.type='sine';
+    o.connect(g);g.connect(audioCtx.destination);
+    o.frequency.setValueAtTime(380,audioCtx.currentTime);
+    o.frequency.exponentialRampToValueAtTime(520,audioCtx.currentTime+0.12);
+    g.gain.setValueAtTime(0.10,audioCtx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001,audioCtx.currentTime+0.18);
+    o.start();o.stop(audioCtx.currentTime+0.18);
+  }catch(e){}
+}
+
+function playSoundCorrect(){
+  if(!audioCtx)return;
+  try{
+    [0,0.1,0.22].forEach((t,i)=>{
+      const o=audioCtx.createOscillator();
+      const g=audioCtx.createGain();
+      o.connect(g);g.connect(audioCtx.destination);
+      o.frequency.value=[440,554,659][i];
+      g.gain.setValueAtTime(0.09,audioCtx.currentTime+t);
+      g.gain.exponentialRampToValueAtTime(0.001,audioCtx.currentTime+t+0.15);
+      o.start(audioCtx.currentTime+t);
+      o.stop(audioCtx.currentTime+t+0.15);
+    });
+  }catch(e){}
+}
+
+function playSoundWrong(){
+  if(!audioCtx)return;
+  try{
+    const o=audioCtx.createOscillator();
+    const g=audioCtx.createGain();
+    o.type='sawtooth';
+    o.connect(g);g.connect(audioCtx.destination);
+    o.frequency.setValueAtTime(260,audioCtx.currentTime);
+    o.frequency.exponentialRampToValueAtTime(180,audioCtx.currentTime+0.2);
+    g.gain.setValueAtTime(0.08,audioCtx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001,audioCtx.currentTime+0.22);
+    o.start();o.stop(audioCtx.currentTime+0.22);
+  }catch(e){}
+}
+// ======================== PANELS ========================
+let activePanel=null,activeCard=null;
+function openPanel(id,card){
+  // ripple
+  const r=document.createElement('span');r.className='ripple';
+  const sz=Math.max(card.offsetWidth,card.offsetHeight);
+  r.style.cssText=`width:${sz}px;height:${sz}px;left:${(card.offsetWidth-sz)/2}px;top:${(card.offsetHeight-sz)/2}px;`;
+  card.appendChild(r);setTimeout(()=>r.remove(),600);
+  playSoundClick();
+  if(activePanel){document.getElementById(activePanel).classList.remove('active')}
+  if(activeCard){activeCard.classList.remove('active')}
+  if(activePanel===id){activePanel=null;activeCard=null;return}
+  activePanel=id;activeCard=card;
+  document.getElementById(id).classList.add('active');
+  card.classList.add('active');
+  document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'});
+  if(id==='p2')renderFlashcards();
+  if(id==='p3')buildMasterclassQuiz();
+  if(id==='p4')buildOlympiadQuiz();
+  if(id==='p5')buildMindMap();
+  if(id==='p6')buildActivities();
+  if(id==='p7')updateReport();
+  ['s1','s2','s3','s4','s5'].forEach(s=>{renderSectionMCQs('mcq-'+s,s)});
+}
+function showSec(id,btn){
+  document.querySelectorAll('.section-content').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.sec-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+  trackSection(id);
+}
+
+// ===== ENHANCED SECTION NAVIGATION (P1) =====
+const secColors=['var(--t1)','var(--t2)','var(--t3)','var(--t4)','var(--t5)'];
+const secIds=['s1','s2','s3','s4','s5'];
+let curSecIdx=0;
+
+function showSecEnhanced(id,btn,idx){
+  document.querySelectorAll('.section-content-enhanced').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.sec-btn-enhanced').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+  // Update spotlight bar
+  const spot=document.getElementById('sec-spotlight');
+  if(spot)spot.style.background=secColors[idx];
+  // Update progress dots
+  document.querySelectorAll('.ch-dot').forEach((d,i)=>{
+    d.style.transform=i===idx?'scale(1.6)':'scale(1)';
+  });
+  curSecIdx=idx;
+  trackSection(id);
+  playSoundClick();
+}
+
+function showSecByIdx(idx){
+  const btn=document.querySelectorAll('.sec-btn-enhanced')[idx];
+  if(btn)btn.click();
+}
+
+// Sound integrated - see top of script
+
+
+// Sound integrated into openPanel directly
+// TOAST
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2500)}
+
+// ======================== KEYWORD POPUP ========================
+document.addEventListener('click',function(e){
+  const kw=e.target.closest('.kw');
+  const popup=document.getElementById('kw-popup');
+  if(kw){
+    document.getElementById('kw-title').textContent=kw.dataset.word;
+    document.getElementById('kw-def').textContent=kw.dataset.def;
+    document.getElementById('kw-ex').textContent='Example: '+kw.dataset.ex;
+    const rect=kw.getBoundingClientRect();
+    let left=rect.left,top=rect.bottom+8;
+    if(left+280>window.innerWidth)left=window.innerWidth-290;
+    if(top+160>window.innerHeight)top=rect.top-170;
+    popup.style.left=left+'px';popup.style.top=top+'px';popup.style.display='block';
+  }else{popup.style.display='none'}
+});
+
+// ======================== TTS ========================
+let selectedText='';
+document.addEventListener('mouseup',function(){
+  const sel=window.getSelection().toString().trim();
+  if(sel.length>5){
+    selectedText=sel;
+    const range=window.getSelection().getRangeAt(0).getBoundingClientRect();
+    const tts=document.getElementById('tts-popup');
+    tts.style.left=Math.min(range.left,window.innerWidth-220)+'px';
+    tts.style.top=(range.top-50+window.scrollY)+'px';
+    tts.classList.add('show');
+  }
+});
+function speakSelection(lang){
+  window.speechSynthesis.cancel();
+  const speed=parseFloat(document.getElementById('tts-speed').value);
+  const chunks=selectedText.match(/[^.!?]+[.!?]*/g)||[selectedText];
+  chunks.forEach(chunk=>{const u=new SpeechSynthesisUtterance(chunk);u.lang=lang==='hi'?'hi-IN':'en-IN';u.rate=speed;window.speechSynthesis.speak(u)});
+}
+
+// ======================== HERO CANVAS — Bio Glassmorphism Backdrop ========================
+(function(){
+  const canvas = document.getElementById('heroCanvas');
+  if(!canvas) return;
+  const ctx = canvas.getContext('2d');
+
+  let W, H, mouseX = -999, mouseY = -999;
+
+  function resize(){
+    W = canvas.width  = canvas.offsetWidth  || window.innerWidth;
+    H = canvas.height = canvas.offsetHeight || window.innerHeight * 0.96;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  canvas.parentElement.addEventListener('mousemove', e=>{
+    const r = canvas.getBoundingClientRect();
+    mouseX = e.clientX - r.left;
+    mouseY = e.clientY - r.top;
+  });
+  canvas.parentElement.addEventListener('mouseleave', ()=>{ mouseX=-999; mouseY=-999; });
+
+  // ── Grid config ──────────────────────────────────────────────────────
+  const GRID = 52;  // px between lines
+
+  // ── Floating cells ───────────────────────────────────────────────────
+  const CELL_COUNT = 13;
+  const cells = Array.from({length: CELL_COUNT}, (_, i) => ({
+    x:  Math.random() * 1400,
+    y:  Math.random() * 900,
+    r:  28 + Math.random() * 54,          // radius
+    vx: (Math.random() - 0.5) * 0.35,
+    vy: (Math.random() - 0.5) * 0.28,
+    phase:  Math.random() * Math.PI * 2,
+    pulseSpeed: 0.008 + Math.random() * 0.012,
+    // Teal ↔ lavender ↔ rose palette
+    hue:  [172, 185, 195, 210, 255, 270, 285, 300][Math.floor(Math.random()*8)],
+    sat:  55  + Math.random() * 30,
+    lit:  60  + Math.random() * 20,
+    alpha: 0.13 + Math.random() * 0.14,
+    innerR: 0, // for nucleus detail
+  }));
+
+  // ── Bokeh blobs (large background glow) ──────────────────────────────
+  const bokeh = [
+    { xf:0.15, yf:0.20, r:320, h:168, a:0.07, sp:0.0006, ph:0.0 },
+    { xf:0.82, yf:0.15, r:260, h:210, a:0.06, sp:0.0008, ph:1.6 },
+    { xf:0.55, yf:0.75, r:300, h:280, a:0.07, sp:0.0005, ph:3.1 },
+    { xf:0.10, yf:0.80, r:200, h:195, a:0.05, sp:0.0009, ph:2.0 },
+    { xf:0.90, yf:0.60, r:240, h:255, a:0.06, sp:0.0007, ph:0.8 },
+  ];
+
+  let t = 0;
+
+  function drawBackground(){
+    // Crisp white-to-mint-to-lavender gradient
+    const bg = ctx.createLinearGradient(0, 0, W, H);
+    bg.addColorStop(0.00, '#f0faf7');
+    bg.addColorStop(0.35, '#e8f4fb');
+    bg.addColorStop(0.65, '#f2eefa');
+    bg.addColorStop(1.00, '#fdf0f5');
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+  }
+
+  function drawBokeh(){
+    bokeh.forEach(b => {
+      const bx = b.xf * W + Math.sin(t * b.sp + b.ph) * 70;
+      const by = b.yf * H + Math.cos(t * b.sp * 0.7 + b.ph) * 50;
+      const g = ctx.createRadialGradient(bx, by, 0, bx, by, b.r);
+      g.addColorStop(0, `hsla(${b.h},65%,72%,${b.a})`);
+      g.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.beginPath();
+      ctx.arc(bx, by, b.r, 0, Math.PI*2);
+      ctx.fillStyle = g; ctx.fill();
+    });
+  }
+
+  function drawGrid(){
+    const GLOW_DIST = 90; // px from cursor to start glow
+
+    // Vertical lines
+    for(let x = GRID; x < W; x += GRID){
+      const dCursor = Math.abs(x - mouseX);
+      const glow = dCursor < GLOW_DIST ? (1 - dCursor / GLOW_DIST) : 0;
+      const alpha = 0.055 + glow * 0.28;
+      const width  = 0.6  + glow * 1.2;
+      const hue    = 175  + glow * 50; // shift from teal toward purple when glowing
+
+      ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H);
+      ctx.strokeStyle = `hsla(${hue},60%,52%,${alpha})`;
+      ctx.lineWidth = width; ctx.stroke();
+
+      if(glow > 0.3){
+        // soft luminous line
+        ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H);
+        ctx.strokeStyle = `hsla(${hue},80%,72%,${glow * 0.18})`;
+        ctx.lineWidth = 4; ctx.stroke();
+      }
+    }
+    // Horizontal lines
+    for(let y = GRID; y < H; y += GRID){
+      const dCursor = Math.abs(y - mouseY);
+      const glow = dCursor < GLOW_DIST ? (1 - dCursor / GLOW_DIST) : 0;
+      const alpha = 0.055 + glow * 0.28;
+      const width  = 0.6  + glow * 1.2;
+      const hue    = 175  + glow * 50;
+
+      ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y);
+      ctx.strokeStyle = `hsla(${hue},60%,52%,${alpha})`;
+      ctx.lineWidth = width; ctx.stroke();
+
+      if(glow > 0.3){
+        ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y);
+        ctx.strokeStyle = `hsla(${hue},80%,72%,${glow * 0.18})`;
+        ctx.lineWidth = 4; ctx.stroke();
+      }
+    }
+    // Intersection dot glow at mouse-nearest grid node
+    if(mouseX > 0){
+      const nx = Math.round(mouseX / GRID) * GRID;
+      const ny = Math.round(mouseY / GRID) * GRID;
+      const dist = Math.hypot(nx - mouseX, ny - mouseY);
+      if(dist < GRID * 0.8){
+        const intensity = 1 - dist / (GRID * 0.8);
+        const grd = ctx.createRadialGradient(nx, ny, 0, nx, ny, 14 * intensity);
+        grd.addColorStop(0, `rgba(100,210,190,${intensity * 0.55})`);
+        grd.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.beginPath(); ctx.arc(nx, ny, 14, 0, Math.PI*2);
+        ctx.fillStyle = grd; ctx.fill();
+      }
+    }
+  }
+
+  function drawCells(){
+    const REPEL_DIST = 130;
+
+    cells.forEach(c => {
+      // cursor repulsion
+      const dx = c.x - mouseX, dy = c.y - mouseY;
+      const dist = Math.hypot(dx, dy);
+      if(dist < REPEL_DIST && dist > 0){
+        const force = (REPEL_DIST - dist) / REPEL_DIST;
+        c.vx += (dx / dist) * force * 0.55;
+        c.vy += (dy / dist) * force * 0.55;
+      }
+      // gentle friction
+      c.vx *= 0.978; c.vy *= 0.978;
+      // drift
+      c.x += c.vx; c.y += c.vy;
+      c.phase += c.pulseSpeed;
+
+      // wrap around
+      if(c.x < -c.r*2) c.x = W + c.r;
+      if(c.x > W+c.r*2) c.x = -c.r;
+      if(c.y < -c.r*2) c.y = H + c.r;
+      if(c.y > H+c.r*2) c.y = -c.r;
+
+      const pr = c.r * (1 + Math.sin(c.phase) * 0.06); // pulse radius
+      const isNear = dist < REPEL_DIST + 60;
+
+      // outer glow
+      const glow = ctx.createRadialGradient(c.x, c.y, pr*0.3, c.x, c.y, pr*1.6);
+      glow.addColorStop(0, `hsla(${c.hue},${c.sat}%,${c.lit}%,${c.alpha * 0.5})`);
+      glow.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.beginPath(); ctx.arc(c.x, c.y, pr*1.6, 0, Math.PI*2);
+      ctx.fillStyle = glow; ctx.fill();
+
+      // glass disc fill
+      const fill = ctx.createRadialGradient(c.x - pr*0.3, c.y - pr*0.3, pr*0.05, c.x, c.y, pr);
+      fill.addColorStop(0, `hsla(${c.hue},${c.sat+10}%,${c.lit+12}%,${c.alpha + 0.04})`);
+      fill.addColorStop(0.6, `hsla(${c.hue},${c.sat}%,${c.lit}%,${c.alpha})`);
+      fill.addColorStop(1,   `hsla(${c.hue},${c.sat-10}%,${c.lit-8}%,${c.alpha * 0.6})`);
+      ctx.beginPath(); ctx.arc(c.x, c.y, pr, 0, Math.PI*2);
+      ctx.fillStyle = fill; ctx.fill();
+
+      // glass border stroke
+      ctx.beginPath(); ctx.arc(c.x, c.y, pr, 0, Math.PI*2);
+      ctx.strokeStyle = `hsla(${c.hue},60%,80%,${0.35 + (isNear ? 0.25 : 0)})`;
+      ctx.lineWidth = 1.2; ctx.stroke();
+
+      // inner nucleus dot
+      const nR = pr * 0.22;
+      const nG = ctx.createRadialGradient(c.x, c.y, 0, c.x, c.y, nR);
+      nG.addColorStop(0, `hsla(${c.hue},70%,45%,0.45)`);
+      nG.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.beginPath(); ctx.arc(c.x, c.y, nR, 0, Math.PI*2);
+      ctx.fillStyle = nG; ctx.fill();
+
+      // specular highlight (top-left rim)
+      const hl = ctx.createRadialGradient(c.x - pr*0.38, c.y - pr*0.38, 0, c.x - pr*0.38, c.y - pr*0.38, pr*0.45);
+      hl.addColorStop(0, `rgba(255,255,255,0.42)`);
+      hl.addColorStop(1, 'rgba(255,255,255,0)');
+      ctx.beginPath(); ctx.arc(c.x, c.y, pr, 0, Math.PI*2);
+      ctx.fillStyle = hl; ctx.fill();
+    });
+  }
+
+  function drawCentreVignette(){
+    // Bright high-contrast centre "reading zone" — soft radial spotlight
+    const cx = W/2, cy = H * 0.44;
+    const r = Math.min(W, H) * 0.38;
+    const spot = ctx.createRadialGradient(cx, cy, r*0.05, cx, cy, r);
+    spot.addColorStop(0, 'rgba(255,255,255,0.30)');
+    spot.addColorStop(0.5, 'rgba(255,255,255,0.10)');
+    spot.addColorStop(1, 'rgba(255,255,255,0)');
+    ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI*2);
+    ctx.fillStyle = spot; ctx.fill();
+  }
+
+  function draw(){
+    ctx.clearRect(0, 0, W, H);
+    drawBackground();
+    drawBokeh();
+    drawGrid();
+    drawCells();
+    drawCentreVignette();
+    t++;
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+// ======================== SHOWCASE CANVAS ========================
+(function(){
+  const canvas=document.getElementById('showcaseCanvas');
+  const ctx=canvas.getContext('2d');
+  const W=canvas.width,H=canvas.height;
+  const labels=['Introduction','Physical Changes','Emotional Health','Female Repro. Health','Healthy Adolescence'];
+  let idx=0,t=0;
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    const label=labels[idx%labels.length];
+    const icons=[['👶','🧒','🧑‍🦱','🧑','👨'],['📏','🗣️','🧴','💇','💪'],['😊','😢','😤','🥲','🤔'],['🩸','🥚','🏠','🔗','💊'],['🥛','🥬','🥚','🏃','🚿']];
+    const cur=icons[idx%icons.length];
+    ctx.fillStyle='rgba(74,155,140,0.05)';ctx.fillRect(0,0,W,H);
+    cur.forEach((ic,i)=>{
+      const x=20+i*(W-40)/5+(W-40)/10;
+      ctx.font='28px serif';ctx.textAlign='center';ctx.fillText(ic,x,50);
+    });
+    ctx.fillStyle='rgba(26,80,80,0.85)';ctx.font='bold 13px Baloo 2,sans-serif';ctx.textAlign='center';
+    ctx.fillText(label,W/2,90);
+    t++;if(t>120){t=0;idx++}
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+// ======================== SECTION MCQs (5 per topic, from PDF) ========================
+const sectionMCQs={
+  s1:[
+    {q:"Which of the following best describes 'adolescence'?",opts:['A) The stage of life from birth to age 5','B) The transition stage from childhood to adulthood, roughly ages 10–19','C) A disease affecting teenagers','D) Only the physical changes that happen in boys'],ans:1,exp:"Adolescence is the developmental stage spanning 10–19 years involving physical, emotional, and behavioural changes in both boys and girls."},
+    {q:"Which of the following changes is COMMON to BOTH boys and girls during puberty?",opts:['A) Breast development','B) Deepening of voice (marked)','C) Body hair in underarms and pubic region','D) Widening of hips'],ans:2,exp:"Body hair growth in the underarms and pubic region occurs in both boys and girls as a secondary sexual characteristic driven by hormones."},
+    {q:"The Adam's Apple in the throat is caused by the growth of which structure during puberty?",opts:['A) The thyroid gland','B) The trachea','C) The larynx (voice box)','D) The oesophagus'],ans:2,exp:"The larynx grows significantly in boys under the influence of testosterone, forming the visible Adam's Apple and causing voice deepening."},
+    {q:"Assertion (A): Acne is extremely common during adolescence. Reason (R): Hormones stimulate the sebaceous glands to produce excess oil, clogging skin pores and causing pimples. Choose the correct option:",opts:['A) Both A and R are true, and R is the correct explanation of A','B) Both A and R are true, but R is NOT the correct explanation of A','C) A is true, but R is false','D) A is false, but R is true'],ans:0,exp:"Both the assertion and reason are accurate — hormonal changes during puberty activate oil glands, directly causing the acne seen in about 85% of teenagers."},
+    {q:"Which of the following is classified as a PRIMARY sexual characteristic?",opts:['A) Widening of hips','B) Deepening of voice','C) Breast development','D) Menstruation and sperm production'],ans:3,exp:"Primary sexual characteristics are directly involved in reproduction. Menstruation and sperm production are primary; voice change and breast development are secondary."}
+  ],
+  s2:[
+    {q:"In which organ of the female reproductive system does fertilisation of the egg by sperm typically occur?",opts:['A) Uterus','B) Ovary','C) Fallopian tube','D) Vagina'],ans:2,exp:"The egg travels through the fallopian tube after release from the ovary. If sperm are present, fertilisation occurs here before the fertilised egg travels to the uterus."},
+    {q:"On which day of the menstrual cycle does OVULATION typically occur?",opts:['A) Day 1','B) Day 5','C) Day 14','D) Day 28'],ans:2,exp:"Ovulation — the release of a mature egg from the ovary — occurs approximately on Day 14 of the 28-day cycle and represents the most fertile phase."},
+    {q:"Assertion (A): Menstruation involves mild cramping and discomfort for many girls. Reason (R): Menstruation is the shedding of the thickened uterine lining, which involves muscular contractions of the uterus. Choose the correct option:",opts:['A) Both A and R are true, and R is the correct explanation of A','B) Both A and R are true, but R is NOT the correct explanation of A','C) A is true, but R is false','D) A is false, but R is true'],ans:0,exp:"Uterine muscles contract to expel the lining, which is a natural cause of the cramps experienced during menstruation — so R correctly explains A."},
+    {q:"Which hormones primarily regulate the menstrual cycle in females?",opts:['A) Testosterone and adrenaline','B) Estrogen and progesterone','C) Insulin and glucagon','D) Cortisol and thyroxine'],ans:1,exp:"Estrogen and progesterone are the primary female sex hormones produced by the ovaries. They regulate egg maturation, uterine lining thickening, and the monthly menstrual cycle."},
+    {q:"How frequently should sanitary pads be changed during menstruation to maintain proper hygiene?",opts:['A) Once every 24 hours','B) Only when soaked through','C) Every 4–6 hours, even with light flow','D) Every 12 hours'],ans:2,exp:"Pads should be changed every 4–6 hours to prevent bacterial growth, unpleasant odour, rashes, and infections — even if the flow appears light."}
+  ],
+  s3:[
+    {q:"Why do adolescents often experience intense mood swings?",opts:['A) Because they do not sleep enough','B) Because of hormonal changes that affect the brain\'s emotional centres','C) Because of too much screen time','D) Because they eat unhealthy food'],ans:1,exp:"Hormones produced during adolescence act on the brain — particularly the amygdala — causing teens to experience emotions more intensely than at other life stages."},
+    {q:"If an adolescent feels nervous before an exam and decides to ask a teacher for help, what is the most likely BEHAVIOUR outcome according to the Emotion→Decision→Behaviour chain?",opts:['A) An argument with the teacher','B) Increased anxiety and withdrawal','C) Calmly handling the situation and building confidence','D) Running away from the exam'],ans:2,exp:"Choosing a positive decision (asking for help) when feeling nervous leads to a constructive behaviour outcome — the problem is addressed and confidence grows."},
+    {q:"Assertion (A): Adolescents are more likely to take impulsive risks compared to adults. Reason (R): The prefrontal cortex, responsible for decision-making, is still developing in adolescents. Choose the correct option:",opts:['A) Both A and R are true, and R is the correct explanation of A','B) Both A and R are true, but R is NOT the correct explanation of A','C) A is true, but R is false','D) A is false, but R is true'],ans:0,exp:"Since the prefrontal cortex (logical decision-making centre) is still maturing in adolescents, emotional responses often dominate before logic can intervene, leading to impulsive risk-taking."},
+    {q:"Which of the following is a healthy coping strategy for managing strong emotions during adolescence?",opts:['A) Isolating yourself and avoiding all people','B) Suppressing feelings to appear strong','C) Expressing emotions through art, music, journaling, or sport','D) Blaming others for your mood'],ans:2,exp:"Healthy coping strategies channel strong emotions into constructive outlets. Art, music, physical activity, and journaling all help process emotions positively."},
+    {q:"What does 'self-awareness' mean in the context of emotional development?",opts:['A) Being aware only of other people\'s mistakes','B) Understanding your own feelings and why you feel them','C) Memorising facts about emotions from a textbook','D) Hiding your emotions from others'],ans:1,exp:"Self-awareness is the ability to notice your emotional state and understand its cause. It enables you to respond wisely rather than reacting impulsively — a key sign of emotional maturity."}
+  ],
+  s4:[
+    {q:"Why is iron especially important for adolescent girls?",opts:['A) It helps with digestion','B) It compensates for blood loss during menstruation and prevents anaemia','C) It builds bone density','D) It provides quick energy'],ans:1,exp:"Girls lose iron during menstruation each month. Adequate iron intake is essential to produce haemoglobin, prevent fatigue, and avoid iron-deficiency anaemia during this rapid growth phase."},
+    {q:"Which nutrient group should occupy the LARGEST portion of an adolescent's daily diet for energy?",opts:['A) Fats','B) Vitamins and minerals','C) Carbohydrates','D) Proteins only'],ans:2,exp:"Carbohydrates are the body's primary energy source and should form the largest portion of the diet. They fuel daily activities, brain function, and the rapid physical growth of adolescence."},
+    {q:"Assertion (A): Personal hygiene becomes especially important during adolescence. Reason (R): Sweat and oil glands become more active during adolescence due to hormonal changes. Choose the correct option:",opts:['A) Both A and R are true, and R is the correct explanation of A','B) Both A and R are true, but R is NOT the correct explanation of A','C) A is true, but R is false','D) A is false, but R is true'],ans:0,exp:"Hormones during adolescence increase activity of sweat and sebaceous (oil) glands, making regular hygiene critical to prevent infections, body odour, and skin conditions like acne."},
+    {q:"Which chemical is released by the brain during exercise that helps boost mood and reduce stress?",opts:['A) Insulin','B) Adrenaline','C) Endorphins','D) Testosterone'],ans:2,exp:"Endorphins are natural mood-elevating chemicals released by the brain during physical activity. They reduce stress, improve sleep quality, and contribute to overall emotional wellbeing."},
+    {q:"Which of the following is the MOST complete definition of a balanced diet for an adolescent?",opts:['A) Eating only fruits and vegetables','B) Avoiding junk food completely','C) Having proteins and vitamins in meals','D) Including carbohydrates, proteins, fats, vitamins, minerals, and water in correct proportions'],ans:3,exp:"A truly balanced diet includes all six nutrient groups — carbohydrates, proteins, fats, vitamins, minerals, and water — in the right amounts to support the rapid physical and mental growth of adolescence."}
+  ],
+  s5:[
+    {q:"Anika keeps receiving hurtful, mocking messages on social media from an anonymous account. This situation BEST describes:",opts:['A) Friendly teasing between classmates','B) Cyberbullying','C) Constructive online feedback','D) Digital marketing'],ans:1,exp:"Repeated hurtful or threatening messages sent online to hurt or humiliate someone is the definition of cyberbullying. It is harmful, unacceptable, and should be reported to a trusted adult."},
+    {q:"Which substance PRIMARILY causes mouth cancer, tooth loss, and bleeding gums in adolescents?",opts:['A) Alcohol','B) Cigarettes','C) Gutka / Chewing Tobacco','D) Illegal drugs'],ans:2,exp:"Gutka is a chewed tobacco product that contains carcinogens. It is directly linked to mouth cancer, gum disease, tooth loss, and staining — especially dangerous in adolescents whose tissues are still developing."},
+    {q:"Assertion (A): Adolescents are at higher risk of developing addiction compared to adults. Reason (R): The prefrontal cortex (decision-making brain area) is still developing in adolescents, making them more susceptible to impulsive choices and peer pressure. Choose the correct option:",opts:['A) Both A and R are true, and R is the correct explanation of A','B) Both A and R are true, but R is NOT the correct explanation of A','C) A is true, but R is false','D) A is false, but R is true'],ans:0,exp:"An immature prefrontal cortex means adolescents are less able to evaluate long-term consequences, making them more susceptible to peer pressure, risk-taking, and substance experimentation that leads to addiction."},
+    {q:"Which government initiative specifically helps adolescents resist drug and substance abuse in India?",opts:['A) Swachh Bharat Abhiyaan','B) Fit India Movement','C) Nasha Mukt Bharat Abhiyaan','D) Digital India Campaign'],ans:2,exp:"The Nasha Mukt Bharat Abhiyaan (Drug-Free India Campaign) is a national government programme targeting substance abuse prevention, especially among young people, with a helpline at 14446."},
+    {q:"Which of the following BEST represents responsible social media behaviour for an adolescent?",opts:['A) Sharing a friend\'s photo in a group chat without asking','B) Accepting all friend requests to build a large network','C) Thinking carefully before posting and asking permission before tagging others','D) Posting every daily activity publicly to stay connected'],ans:2,exp:"Responsible digital citizenship means thinking before posting, respecting others' privacy, seeking permission before sharing content, and using social media in ways that do not harm others."}
+  ]
+};
+
+function renderSectionMCQs(containerId,sectionId){
+  const container=document.getElementById(containerId);
+  if(!container||container.dataset.rendered)return;
+  container.dataset.rendered='1';
+  const qs=sectionMCQs[sectionId]||[];
+  qs.forEach((q,qi)=>{
+    const div=document.createElement('div');div.className='mcq-item';
+    div.innerHTML=`<div class="mcq-q">${qi+1}. ${q.q}</div><div class="mcq-opts">${q.opts.map((o,oi)=>`<button class="mcq-opt" onclick="checkMCQ(this,${oi===q.ans},${qi},'${sectionId}','${containerId}')">${o}</button>`).join('')}</div><div class="mcq-feedback"></div>`;
+    container.appendChild(div);
+  });
+}
+function checkMCQ(btn,correct,qi,topic,cid){
+  const item=btn.closest('.mcq-item');
+  if(item.dataset.answered)return;
+  item.dataset.answered='1';
+  item.querySelectorAll('.mcq-opt').forEach(b=>b.disabled=true);
+  btn.classList.add(correct?'correct':'wrong');
+  const fb=item.querySelector('.mcq-feedback');
+  fb.className='mcq-feedback show '+(correct?'correct':'wrong');
+  if(correct){
+    const qs=sectionMCQs[topic];
+    fb.textContent='✅ Correct! '+qs[qi].exp;
+    playSoundCorrect();
+  }else{
+    const qs=sectionMCQs[topic];
+    const correctBtn=item.querySelectorAll('.mcq-opt')[qs[qi].ans];
+    correctBtn.classList.add('correct');
+    fb.textContent='❌ Not quite. '+qs[qi].exp;
+    playSoundWrong();
+  }
+  trackQ(topic,correct);
+}
+
+// ======================== FLASHCARDS ========================
+const flashcards=[
+  // Topic 1 — Adolescence & Puberty (0–7)
+  {icon:'🌱',name:'Adolescence',color:'linear-gradient(135deg,#5BA58C,#7EBFA8)',def:'The transitional phase between childhood and adulthood, generally ages 10–19, marked by physical, emotional, and behavioural changes.',ex:'Comes from the Latin "adolescere" meaning "to grow up"'},
+  {icon:'⚡',name:'Puberty',color:'linear-gradient(135deg,#5BA58C,#7EBFA8)',def:'A biological phase triggered by hormones where the body develops and prepares for adulthood and reproduction.',ex:'Key hormones: Testosterone (boys), Oestrogen & Progesterone (girls)'},
+  {icon:'🧬',name:'Hormones',color:'linear-gradient(135deg,#5BA58C,#7EBFA8)',def:'Chemical messengers secreted by endocrine glands that regulate growth, development, mood, and reproduction.',ex:'Hormones travel through the bloodstream to reach target organs'},
+  {icon:'🗣️',name:"Adam's Apple",color:'linear-gradient(135deg,#5BA58C,#7EBFA8)',def:'The visible bump on the throat caused by the growing larynx (voice box) during puberty, more prominent in boys.',ex:'Both boys and girls have a larynx, but boys experience more noticeable growth'},
+  {icon:'🧴',name:'Acne',color:'linear-gradient(135deg,#5BA58C,#7EBFA8)',def:'Skin condition caused by clogged pores due to excess oil (sebum) production from sebaceous glands during puberty.',ex:'About 85% of teens experience acne — it is natural and temporary'},
+  {icon:'💪',name:'Secondary Sexual Characteristics',color:'linear-gradient(135deg,#5BA58C,#7EBFA8)',def:'Physical features that appear during puberty distinguishing males and females, but NOT directly involved in reproduction.',ex:'Voice change, breast development, acne, body hair growth'},
+  {icon:'🔴',name:'Primary Sexual Characteristics',color:'linear-gradient(135deg,#5BA58C,#7EBFA8)',def:'Features directly involved in reproduction — such as ovaries releasing eggs and testes producing sperm.',ex:'Menstruation (girls), sperm production (boys) are primary characteristics'},
+  {icon:'🌿',name:'Sebaceous Glands',color:'linear-gradient(135deg,#5BA58C,#7EBFA8)',def:'Oil-producing glands in the skin whose activity increases during puberty due to hormonal stimulation.',ex:'Excess sebum clogs pores, causing pimples and acne during adolescence'},
+  // Topic 2 — Female Reproductive System & Menstrual Cycle (8–14)
+  {icon:'🩸',name:'Menstrual Cycle',color:'linear-gradient(135deg,#C25B7A,#D97B98)',def:'A 28–30 day cycle in which the female body prepares for possible pregnancy by releasing an egg and thickening the uterus lining.',ex:'4 phases: Menstruation → Follicular → Ovulation → Luteal'},
+  {icon:'🌺',name:'Menarche',color:'linear-gradient(135deg,#C25B7A,#D97B98)',def:'The first occurrence of menstruation in a girl\'s life, marking the onset of the menstrual cycle during adolescence.',ex:'Typically occurs between ages 10–14'},
+  {icon:'🛑',name:'Menopause',color:'linear-gradient(135deg,#C25B7A,#D97B98)',def:'The permanent cessation of menstruation, typically occurring around ages 45–50.',ex:'After menopause, the female body can no longer reproduce'},
+  {icon:'🥚',name:'Ovulation',color:'linear-gradient(135deg,#C25B7A,#D97B98)',def:'The release of a mature egg from the ovary, occurring around Day 14 of the menstrual cycle. The most fertile phase.',ex:'If the egg is fertilised, it can implant in the uterus and develop into a baby'},
+  {icon:'🏠',name:'Uterus',color:'linear-gradient(135deg,#C25B7A,#D97B98)',def:'A muscular organ where a fertilised egg can implant and develop into a baby. Prepares monthly by thickening its lining.',ex:'The lining is shed during menstruation if no fertilisation occurs'},
+  {icon:'🔬',name:'Fallopian Tubes',color:'linear-gradient(135deg,#C25B7A,#D97B98)',def:'Two tubes that carry the egg from the ovary to the uterus. Fertilisation by sperm usually takes place here.',ex:'Each ovary has one fallopian tube connecting it to the uterus'},
+  {icon:'💧',name:'Menstrual Hygiene',color:'linear-gradient(135deg,#C25B7A,#D97B98)',def:'Practices to stay clean and healthy during menstruation, including changing pads every 4–6 hours to prevent bacterial growth.',ex:'Biodegradable cloth pads are eco-friendly; conventional pads take ~800 years to decompose'},
+  // Topic 3 — Emotional & Behavioural Changes (15–20)
+  {icon:'🧠',name:'Amygdala',color:'linear-gradient(135deg,#8B6BB5,#AA8ED4)',def:'The emotional centre of the brain that develops faster than the logical prefrontal cortex in adolescents, leading to stronger emotions.',ex:'This is why teens may react more emotionally than logically'},
+  {icon:'🤔',name:'Prefrontal Cortex',color:'linear-gradient(135deg,#8B6BB5,#AA8ED4)',def:'The logical, decision-making part of the brain that is still developing in adolescents, making calm rational thinking harder.',ex:'Fully developed only by age 25 — which explains adolescent impulsiveness'},
+  {icon:'🌊',name:'Mood Swings',color:'linear-gradient(135deg,#8B6BB5,#AA8ED4)',def:'Rapid and unpredictable changes in emotional state common during adolescence, caused by hormonal fluctuations and brain development.',ex:'Feeling very happy then suddenly irritable — both are normal for adolescents'},
+  {icon:'🪞',name:'Self-Awareness',color:'linear-gradient(135deg,#8B6BB5,#AA8ED4)',def:'The ability to recognise and understand your own emotions, thoughts, and how they influence your behaviour.',ex:'Journaling is a great tool to build self-awareness during adolescence'},
+  {icon:'🎯',name:'Coping Strategy',color:'linear-gradient(135deg,#8B6BB5,#AA8ED4)',def:'Healthy techniques to manage difficult emotions, such as exercise, journaling, talking to a trusted adult, art, or deep breathing.',ex:'Doing 30 min of exercise releases endorphins and reduces stress naturally'},
+  {icon:'😊',name:'Endorphins',color:'linear-gradient(135deg,#8B6BB5,#AA8ED4)',def:'Natural "happy hormones" released by the brain during physical activity, reducing stress and improving mood.',ex:'Walking 30 min/day boosts endorphins and improves focus in studies'},
+  // Topic 4 — Nutrition, Hygiene & Physical Activity (21–26)
+  {icon:'🥛',name:'Balanced Diet',color:'linear-gradient(135deg,#C8A83A,#DEC069)',def:'A diet containing all essential nutrients — carbohydrates, proteins, fats, vitamins, minerals and water — in the right amounts.',ex:'Key adolescent nutrients: Calcium, Iron, Protein, Vitamins A, C, D'},
+  {icon:'🦴',name:'Calcium',color:'linear-gradient(135deg,#C8A83A,#DEC069)',def:'A mineral essential for building strong bones and teeth during the rapid bone growth of adolescence.',ex:'Sources: Milk, curd, ragi, cheese, soya beans'},
+  {icon:'🥬',name:'Iron',color:'linear-gradient(135deg,#C8A83A,#DEC069)',def:'A mineral needed to produce haemoglobin in blood. Especially important for girls to compensate for blood loss during menstruation.',ex:'Sources: Spinach, jaggery, dates, lentils, fortified cereals'},
+  {icon:'🛁',name:'Personal Hygiene',color:'linear-gradient(135deg,#C8A83A,#DEC069)',def:'Daily practices that keep the body clean and healthy — bathing, brushing teeth, washing face and hands, clean clothes.',ex:'Sweat glands become more active during puberty — daily bathing is essential'},
+  {icon:'⚽',name:'Physical Activity',color:'linear-gradient(135deg,#C8A83A,#DEC069)',def:'Regular exercise that strengthens bones and muscles, releases endorphins, improves sleep, and sharpens concentration.',ex:'Even 30 minutes of daily walking or sport significantly improves brain function'},
+  {icon:'🚭',name:'Harmful Substances',color:'linear-gradient(135deg,#C8A83A,#DEC069)',def:'Tobacco, alcohol, gutka, and illegal drugs that severely damage the still-developing adolescent body and brain.',ex:'The developing prefrontal cortex makes adolescents especially vulnerable to addiction'},
+  // Topic 5 — Social Life, Online Safety & Healthy Choices (27–32)
+  {icon:'💻',name:'Cyberbullying',color:'linear-gradient(135deg,#4A8BB5,#6AA8D4)',def:'The use of digital technology to hurt, tease, threaten, or humiliate a person — just as harmful as physical bullying.',ex:'Repeated hurtful messages, spreading rumours online, sharing photos without permission'},
+  {icon:'📱',name:'Responsible Social Media',color:'linear-gradient(135deg,#4A8BB5,#6AA8D4)',def:'Using online platforms with kindness, respect, and caution — asking permission before tagging, keeping passwords private, and reporting harm.',ex:'Think before you post — everything online leaves a digital footprint'},
+  {icon:'🤝',name:'Peer Pressure',color:'linear-gradient(135deg,#4A8BB5,#6AA8D4)',def:'Influence from friends or classmates to behave in a certain way, which may sometimes push adolescents towards risky choices.',ex:'Saying NO to peer pressure is a sign of strength and self-respect'},
+  {icon:'🇮🇳',name:'Nasha Mukt Bharat',color:'linear-gradient(135deg,#4A8BB5,#6AA8D4)',def:'A national government campaign preventing drug and substance abuse among young people. National helpline: 14446.',ex:'Nasha Mukt Bharat Abhiyaan — "Drug-Free India" initiative for youth protection'},
+  {icon:'💬',name:'Digital Citizenship',color:'linear-gradient(135deg,#4A8BB5,#6AA8D4)',def:'Responsible and ethical behaviour when using the internet and digital devices, treating others with the same respect as in person.',ex:'Avoid trolling, fake news, and sharing others\' private information online'},
+  {icon:'🛡️',name:'Online Safety',color:'linear-gradient(135deg,#4A8BB5,#6AA8D4)',def:'Practices to protect oneself online — keeping passwords private, not sharing location, blocking harassers, and reporting harmful content.',ex:'Screenshot evidence of cyberbullying and always inform a trusted adult'},
+];
+
+// topic colour map so each card keeps its identity without a header label
+const topicColor=[
+  'var(--t1)','var(--t1)','var(--t1)','var(--t1)','var(--t1)','var(--t1)','var(--t1)','var(--t1)',
+  'var(--t2)','var(--t2)','var(--t2)','var(--t2)','var(--t2)','var(--t2)','var(--t2)',
+  'var(--t3)','var(--t3)','var(--t3)','var(--t3)','var(--t3)','var(--t3)',
+  'var(--t4)','var(--t4)','var(--t4)','var(--t4)','var(--t4)','var(--t4)',
+  'var(--t5)','var(--t5)','var(--t5)','var(--t5)','var(--t5)','var(--t5)',
+];
+
+let flashcardsRendered=false;
+function renderFlashcards(){
+  if(flashcardsRendered)return;
+  flashcardsRendered=true;
+  const grid=document.getElementById('flashcard-grid');
+  // Counter badge
+  const badge=document.createElement('div');
+  badge.style.cssText='display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;flex-wrap:wrap;gap:10px;';
+  badge.innerHTML=`
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <span style="background:var(--t1);color:#fff;border-radius:20px;padding:4px 12px;font-size:0.75rem;font-weight:700;font-family:'Baloo 2',sans-serif;">🌱 T1</span>
+      <span style="background:var(--t2);color:#fff;border-radius:20px;padding:4px 12px;font-size:0.75rem;font-weight:700;font-family:'Baloo 2',sans-serif;">🩸 T2</span>
+      <span style="background:var(--t3);color:#fff;border-radius:20px;padding:4px 12px;font-size:0.75rem;font-weight:700;font-family:'Baloo 2',sans-serif;">❤️ T3</span>
+      <span style="background:var(--t4);color:#fff;border-radius:20px;padding:4px 12px;font-size:0.75rem;font-weight:700;font-family:'Baloo 2',sans-serif;">🥗 T4</span>
+      <span style="background:var(--t5);color:#fff;border-radius:20px;padding:4px 12px;font-size:0.75rem;font-weight:700;font-family:'Baloo 2',sans-serif;">🌐 T5</span>
+    </div>
+    <span id="fc-flip-count" style="font-size:0.82rem;color:var(--text-muted);font-weight:600">0 / ${flashcards.length} flipped</span>`;
+  grid.parentNode.insertBefore(badge,grid);
+
+  let flippedCount=0;
+  flashcards.forEach((fc,idx)=>{
+    const tc=topicColor[idx]||'var(--primary)';
+    const div=document.createElement('div');
+    div.className='fc-wc';
+    div.innerHTML=`<div class="fc-wc-inner">
+      <div class="fc-wc-front" style="background:${fc.color};">
+        <div class="fc-wc-icon">${fc.icon}</div>
+        <div class="fc-wc-name">${fc.name}</div>
+        <div class="fc-wc-tap">✦ tap to reveal ✦</div>
+      </div>
+      <div class="fc-wc-back">
+        <div class="fc-wc-back-name" style="color:${tc}">${fc.icon} ${fc.name}</div>
+        <div class="fc-wc-def">${fc.def}</div>
+        <div class="fc-wc-ex">💡 ${fc.ex}</div>
+      </div>
+    </div>`;
+    div.onclick=()=>{
+      const wasFlipped=div.classList.contains('flipped');
+      div.classList.toggle('flipped');
+      playSoundFlip();
+      trackQ('Flashcards',true);
+      if(!wasFlipped){flippedCount++;const el=document.getElementById('fc-flip-count');if(el)el.textContent=`${flippedCount} / ${flashcards.length} flipped`;}
+    };
+    grid.appendChild(div);
+  });
+}
+
+// ======================== MASTERCLASS QUIZ DATA (10 moderate MCQs — whole chapter) ========================
+const masterclassQs=[
+  {q:"Which of the following CORRECTLY pairs a hormone with its primary role during adolescence?",opts:['A) Testosterone → triggers breast development in girls','B) Oestrogen → deepens voice significantly in boys','C) Testosterone → responsible for voice deepening and facial hair in boys','D) Progesterone → causes acne in both boys and girls'],ans:2,diff:'medium',exp:"Testosterone is the primary male sex hormone that drives voice deepening, facial hair, and muscle development in boys. Oestrogen and Progesterone are female sex hormones controlling the menstrual cycle and breast development."},
+  {q:"The term 'menarche' refers to:",opts:['A) The permanent end of menstruation around age 45–50','B) The release of a mature egg from the ovary','C) The first occurrence of menstruation in a girl\'s life','D) The thickening of the uterine lining each month'],ans:2,diff:'medium',exp:"Menarche is the first menstruation. Menopause is the permanent end of menstruation. Ovulation is the release of the egg. The uterine lining thickening is part of the follicular and luteal phases."},
+  {q:"A 13-year-old boy's voice frequently cracks when he speaks. Which of the following correctly explains this?",opts:['A) His trachea is blocked due to an infection','B) His larynx is growing under the influence of testosterone, changing vocal cord size','C) He has a deficiency of calcium','D) His oesophagus is growing rapidly'],ans:1,diff:'medium',exp:"The larynx (voice box) grows rapidly during puberty in boys due to testosterone. As the vocal cords lengthen and thicken, the voice fluctuates between low and high pitches, causing cracking sounds."},
+  {q:"During which phase of the menstrual cycle is the uterine lining being actively SHED?",opts:['A) Follicular Phase (Day 1–13)','B) Ovulation (Day 14)','C) Luteal Phase (Day 15–28)','D) Menstruation Phase (Day 1–5)'],ans:3,diff:'medium',exp:"During the menstruation phase (Days 1–5), the unfertilised egg and the thickened uterine lining are shed through the vagina, as pregnancy did not occur in the previous cycle."},
+  {q:"Priya often feels very angry after school but immediately snaps at her family. According to the Emotion→Decision→Behaviour chain, what would be the HEALTHIEST first step for Priya?",opts:['A) Yell louder to release the emotion','B) Pause and recognise her emotion before deciding how to respond','C) Ignore the feeling until it goes away','D) Blame others for making her angry'],ans:1,diff:'medium',exp:"Self-awareness — recognising your emotion before acting — allows you to make a thoughtful decision rather than an impulsive reaction. This is the foundation of emotional maturity."},
+  {q:"Which combination of nutrient and its function is CORRECTLY matched for adolescents?",opts:['A) Calcium → produces haemoglobin and prevents anaemia','B) Iron → strengthens bones and teeth','C) Vitamin C → helps in healing wounds and boosts immunity','D) Protein → provides the primary energy for daily activities'],ans:2,diff:'medium',exp:"Vitamin C supports immune function and wound healing. Calcium builds bones, Iron makes haemoglobin, and Carbohydrates (not protein) are the primary energy source."},
+  {q:"Which of the following CORRECTLY differentiates primary from secondary sexual characteristics?",opts:['A) Primary: breast development and voice change; Secondary: menstruation','B) Primary: menstruation and sperm production; Secondary: voice change and body hair','C) Primary: acne and height increase; Secondary: ovulation','D) Primary: body hair; Secondary: testes producing sperm'],ans:1,diff:'medium',exp:"Primary sexual characteristics are directly involved in reproduction (menstruation, sperm production). Secondary characteristics are external signs of puberty (voice change, body hair, breast development) — not directly linked to reproduction."},
+  {q:"Rohan's friend pressures him to try gutka, saying 'just once won't hurt'. Based on what you know about harmful substances and adolescent biology, what is the MOST accurate response?",opts:['A) One attempt is fine since the body can recover quickly at his age','B) Even a single attempt can begin addiction because the adolescent brain is still developing','C) Gutka only causes problems in adults, not in adolescents','D) The risk is only physical — it cannot affect his mental health'],ans:1,diff:'medium',exp:"The adolescent brain's prefrontal cortex is still developing, making it more susceptible to addiction. Even one exposure to substances like gutka can begin addictive patterns, with effects on both physical and mental health."},
+  {q:"The amygdala develops faster than the prefrontal cortex during adolescence. What is the DIRECT consequence of this for a teenager?",opts:['A) They become better at making logical, calm decisions','B) They feel emotions intensely but may struggle to regulate their responses calmly','C) They stop feeling emotions as strongly as younger children','D) Their memory improves significantly compared to adults'],ans:1,diff:'medium',exp:"The amygdala (emotional brain) is more active than the prefrontal cortex (logical brain) during adolescence. This causes teens to feel emotions intensely and react impulsively before the logical brain can moderate the response."},
+  {q:"Which of the following statements about menstruation and hygiene is SCIENTIFICALLY CORRECT?",opts:['A) Girls should avoid bathing during menstruation as it can cause illness','B) Sanitary pads can be changed once a day if the flow is light','C) Biodegradable pads take 500–800 years to decompose in landfills','D) Pads should be changed every 4–6 hours regardless of flow to prevent bacterial growth'],ans:3,diff:'medium',exp:"Pads must be changed every 4–6 hours even with light flow to prevent bacterial growth, odour, rashes, and infections. Bathing during periods is safe. It is conventional (plastic-backed) pads that take 500–800 years; biodegradable pads decompose in 6 months."},
+  {q:"CASE STUDY — Read carefully and answer:\nNeha is 13 years old. Over the past year she has grown 8 cm taller, developed acne, and recently noticed her hips widening. She has NOT yet started menstruation. Her mother says 'something is wrong'. Which of the following responses is MOST accurate?",opts:['A) Neha has a hormonal disorder and needs a doctor immediately','B) These are all signs of secondary sexual characteristics; timing of menarche varies and this is completely normal','C) Only girls who start menstruation first are developing normally','D) Acne at 13 is abnormal and must be treated as a disease'],ans:1,diff:'medium',exp:"All the changes described — height increase, acne, hip widening — are secondary sexual characteristics driven by oestrogen during puberty. Menarche (first menstruation) occurs at different ages for different girls, and its delay does not indicate any disorder."},
+  {q:"CASE STUDY — Read carefully and answer:\nArjun's friend Rishi started using chewing tobacco (gutka) after a classmate said it 'looks cool'. Rishi's older brother smokes. Rishi argues that a few attempts won't hurt since he's young and his body will recover. Based on adolescent biology, which statement BEST evaluates Rishi's reasoning?",opts:['A) Rishi is correct — young bodies heal faster so experimentation is less risky','B) Rishi is partly correct — only long-term use causes damage','C) Rishi is incorrect — the adolescent brain is especially vulnerable to addiction even from first use','D) Rishi is incorrect — only alcohol is dangerous, not gutka'],ans:2,diff:'medium',exp:"The prefrontal cortex (decision-making region) is still developing during adolescence, making the adolescent brain highly susceptible to addiction from even a single exposure. Gutka contains multiple carcinogens that cause mouth cancer, tooth loss, and gum disease regardless of age."},
+  {q:"CASE STUDY — Read carefully and answer:\nSunita, a Class 7 student, often feels very sad and restless around exam time. A classmate tells her: 'Boys don't get stressed like this — emotional problems are only for girls.' What does your knowledge of adolescent emotional changes tell you about this claim?",opts:['A) The classmate is correct — hormonal changes cause more emotional stress in girls than boys','B) The classmate is incorrect — all adolescents experience emotional and behavioural changes due to hormonal and brain development, regardless of gender','C) The classmate is correct — boys have higher testosterone so they are naturally calmer','D) The classmate is incorrect, but only because Sunita is weak-minded'],ans:1,diff:'medium',exp:"Emotional changes during adolescence — mood swings, anxiety, irritability, self-doubt — are universal across all genders. Both boys and girls experience hormonal fluctuations and amygdala-prefrontal cortex imbalance. No gender is 'immune' to emotional changes."},
+  {q:"CASE STUDY — Read carefully and answer:\nRahul's classmates are teasing Deepa online through a fake anonymous account — sharing edited photos and writing hurtful comments. Rahul sees this happening. What should Rahul do FIRST, and why?",opts:['A) Post a counter-message defending Deepa — fighting online is the best solution','B) Ignore it — getting involved may make things worse','C) Take a screenshot of the posts as evidence, then report to a trusted adult or school authority','D) Confront the bullies personally to show strength'],ans:2,diff:'medium',exp:"The first and most important step when encountering cyberbullying is to take a screenshot as evidence (without retaliating), then report immediately to a trusted adult — parent, teacher, or school counsellor. Retaliating escalates the situation; ignoring it allows harm to continue."},
+  {q:"CASE STUDY — Read carefully and answer:\nDr. Sharma is checking 12-year-old Meera's diet. Meera says she avoids milk because it's 'fattening', skips lunch, and eats mostly chips and biscuits. She is experiencing fatigue and her bones feel weaker than before. Which nutrient deficiency is MOST likely causing her symptoms, and what is the BEST advice?",opts:['A) Iron deficiency — she should eat more red meat','B) Vitamin C deficiency — she should eat citrus fruits','C) Calcium deficiency — she needs milk, curd, ragi, and soya to support rapid bone growth during adolescence','D) Protein deficiency — she should eat more eggs and dal only'],ans:2,diff:'medium',exp:"Adolescence is the second-fastest growth phase. Calcium is critical for bone lengthening and strength during this period. Avoiding milk and eating only junk food denies the body calcium, causing weakness and increased fracture risk. Sources include milk, curd, ragi, paneer, and soya."}
+];
+let mcurQ=0,mcurScore=0,mcQuizDone=false;
+function buildMasterclassQuiz(){
+  mcurQ=0;mcurScore=0;mcQuizDone=false;
+  renderMasterQ();
+}
+function renderMasterQ(){
+  const area=document.getElementById('quiz-area');
+  if(mcurQ>=masterclassQs.length){
+    const pct=Math.round(mcurScore/masterclassQs.length*100);
+    const grade=pct>=90?'⭐ Outstanding!':pct>=75?'🎉 Great Job!':pct>=60?'👍 Good Effort!':'💪 Keep Practising!';
+    area.innerHTML=`<div class="quiz-card score-card"><div class="score-big">${mcurScore}/${masterclassQs.length}</div><div style="font-size:1.4rem;margin:8px 0">${grade}</div><p style="color:var(--text-muted)">Score: ${pct}%</p><button class="next-btn show" onclick="buildMasterclassQuiz()">🔄 Try Again</button></div>`;
+    return;
+  }
+  const q=masterclassQs[mcurQ];
+  const diffClass={'easy':'diff-easy','medium':'diff-medium','hard':'diff-hard'}[q.diff];
+  area.innerHTML=`<div class="quiz-card">
+    <div class="quiz-progress-bar"><div class="quiz-progress-fill" style="width:${(mcurQ/masterclassQs.length)*100}%"></div></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+      <span class="diff-tag ${diffClass}">${q.diff.toUpperCase()}</span>
+      <span class="quiz-score">Q${mcurQ+1}/${masterclassQs.length} | Score: ${mcurScore}</span>
+    </div>
+    <div class="quiz-q-text">${q.q.replace(/\n/g,'<br>')}</div>
+    ${q.opts.map((o,i)=>`<button class="quiz-opt" onclick="checkMasterQ(this,${i})">${o}</button>`).join('')}
+    <div class="quiz-explanation" id="qexp"></div>
+    <button class="next-btn" id="qnext" onclick="mcurQ++;renderMasterQ()">Next →</button>
+  </div>`;
+}
+function checkMasterQ(btn,idx){
+  const q=masterclassQs[mcurQ];
+  document.querySelectorAll('.quiz-opt').forEach(b=>b.disabled=true);
+  const correct=idx===q.ans;
+  btn.classList.add(correct?'correct':'wrong');
+  if(!correct)document.querySelectorAll('.quiz-opt')[q.ans].classList.add('correct');
+  if(correct){mcurScore++;playSoundCorrect();}else{playSoundWrong();}
+  document.getElementById('qexp').textContent=(correct?'✅ ':'❌ ')+q.exp;
+  document.getElementById('qexp').classList.add('show');
+  document.getElementById('qnext').classList.add('show');
+  trackQ('Masterclass',correct);
+}
+
+// ======================== OLYMPIAD QUIZ ========================
+const olympiadQs=[
+  {q:"Assertion (A): Adolescent boys experience voice cracking during puberty.\nReason (R): The larynx grows rapidly during puberty due to testosterone, and the vocal cords become longer and thicker.",opts:['A) Both A and R are true, R explains A','B) Both A and R are true, but R does not explain A','C) A is true, R is false','D) A is false, R is true'],ans:0,exp:"Both A and R are true, and R correctly explains A. Testosterone causes laryngeal growth which changes vocal cord dimensions, causing voice cracking."},
+  {q:"Assertion (A): Adolescents often take more risks than adults.\nReason (R): The prefrontal cortex (decision-making brain region) is still maturing during adolescence.",opts:['A) Both A and R are true, R explains A','B) Both A and R are true, R does not explain A','C) A is true, R is false','D) A is false, R is true'],ans:0,exp:"Both statements are true, and R correctly explains A. An underdeveloped prefrontal cortex leads to impulsive, risk-seeking behaviour during adolescence."},
+  {q:"Assertion (A): Menstrual blood is impure and girls should be isolated.\nReason (R): Menstruation involves the shedding of uterine lining which removes toxins from the body.",opts:['A) Both A and R are true, R explains A','B) A is true, R is false','C) A is false, R is true','D) Both A and R are false'],ans:3,exp:"Both are false. Menstruation is a healthy biological process, not impure. The uterine lining is shed because of no fertilisation, not to remove toxins."},
+  {q:"A 12-year-old girl notices she has started menstruating. Which CORRECTLY describes what happened internally?",opts:['A) An egg was fertilised and the uterus is growing','B) An egg was not fertilised; the thickened uterine lining is being shed','C) Her ovaries have stopped functioning','D) Progesterone levels increased to prevent pregnancy'],ans:1,exp:"During menstruation, the unfertilised egg and the thickened uterine lining are shed through the vagina, as pregnancy did not occur."},
+  {q:"Which combination of nutrients would BEST support an adolescent experiencing fatigue, pallor (pale appearance), and difficulty concentrating?",opts:['A) Vitamin C and calcium','B) Iron and Vitamin B12','C) Protein and carbohydrates','D) Fat and Vitamin A'],ans:1,exp:"Fatigue, pallor, and poor concentration are signs of anaemia (iron deficiency). Iron makes haemoglobin; Vitamin B12 supports healthy red blood cell formation."},
+  {q:"The menstrual cycle occurs every 28 days. During which phase is fertilisation most likely to occur?",opts:['A) Day 1–5 (Menstruation phase)','B) Day 6–13 (Follicular phase)','C) Day 14 (Ovulation)','D) Day 15–28 (Luteal phase)'],ans:2,exp:"Ovulation occurs on Day 14 when the mature egg is released from the ovary. This is the fertile window — the egg can be fertilised for 12–24 hours."},
+  {q:"Which of the following is NOT a secondary sexual characteristic?",opts:['A) Deepening of voice in boys','B) Production of sperm in testes','C) Growth of body hair in armpits','D) Widening of hips in girls'],ans:1,exp:"Sperm production is a PRIMARY sexual characteristic — it is directly involved in reproduction. The other options are secondary characteristics (outward signs of puberty)."},
+  {q:"Adolescents who regularly exercise are less likely to experience severe mood swings because:",opts:['A) Exercise suppresses all hormones','B) Exercise releases endorphins which counteract negative emotions','C) Exercise prevents the brain from processing emotions','D) Exercise reduces blood flow to the amygdala permanently'],ans:1,exp:"Physical activity stimulates endorphin release — natural mood-boosting chemicals. This helps adolescents regulate the intense emotional swings caused by hormonal changes."},
+  {q:"If the inner lining of the uterus is described as 'thickening', which phase of the menstrual cycle is occurring?",opts:['A) Menstruation','B) Ovulation','C) Follicular or Luteal phase','D) Menopause'],ans:2,exp:"During the Follicular phase (Days 1–13) and Luteal phase (Days 15–28), the uterus lining thickens in preparation for a possible fertilised egg."},
+  {q:"Why are adolescent girls specifically advised to increase iron intake compared to boys of the same age?",opts:['A) Girls grow faster than boys','B) Iron requirements are genetically higher in females','C) Girls lose blood monthly through menstruation, increasing iron demand','D) Boys get iron from testosterone production'],ans:2,exp:"Menstruation involves blood loss every month. Since haemoglobin (iron-containing protein in blood) is lost, adolescent girls need higher iron intake to replenish it."},
+];
+
+let ocurQ=0,ocurScore=0;
+function buildOlympiadQuiz(){
+  ocurQ=0;ocurScore=0;
+  renderOlympiadQ();
+}
+function renderOlympiadQ(){
+  const area=document.getElementById('olympiad-area');
+  if(ocurQ>=olympiadQs.length){
+    const pct=Math.round(ocurScore/olympiadQs.length*100);
+    const grade=pct>=90?'🏆 Olympiad Champion!':pct>=75?'🥈 Outstanding Performer!':pct>=60?'🥉 Strong Competitor!':'💪 Keep Preparing!';
+    area.innerHTML=`<div class="quiz-card score-card"><div style="font-size:3rem">🏆</div><div class="score-big">${ocurScore}/${olympiadQs.length}</div><div style="font-size:1.4rem;margin:8px 0">${grade}</div><p style="color:var(--text-muted)">Score: ${pct}%</p><button class="next-btn show" onclick="buildOlympiadQuiz()">🔄 Try Again</button></div>`;
+    return;
+  }
+  const q=olympiadQs[ocurQ];
+  area.innerHTML=`<div class="quiz-card">
+    <div class="quiz-progress-bar"><div class="quiz-progress-fill" style="width:${(ocurQ/olympiadQs.length)*100}%"></div></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+      <span class="diff-tag diff-hard">🏆 OLYMPIAD</span>
+      <span class="quiz-score">Q${ocurQ+1}/${olympiadQs.length} | Score: ${ocurScore}</span>
+    </div>
+    <div class="quiz-q-text" style="white-space:pre-line">${q.q}</div>
+    ${q.opts.map((o,i)=>`<button class="quiz-opt" onclick="checkOlympiadQ(this,${i})">${o}</button>`).join('')}
+    <div class="quiz-explanation" id="oqexp"></div>
+    <button class="next-btn" id="oqnext" onclick="ocurQ++;renderOlympiadQ()">Next →</button>
+  </div>`;
+}
+function checkOlympiadQ(btn,idx){
+  const q=olympiadQs[ocurQ];
+  document.querySelectorAll('#olympiad-area .quiz-opt').forEach(b=>b.disabled=true);
+  const correct=idx===q.ans;
+  btn.classList.add(correct?'correct':'wrong');
+  if(!correct)document.querySelectorAll('#olympiad-area .quiz-opt')[q.ans].classList.add('correct');
+  if(correct){ocurScore++;playSoundCorrect();}else{playSoundWrong();}
+  document.getElementById('oqexp').textContent=(correct?'✅ ':'❌ ')+q.exp;
+  document.getElementById('oqexp').classList.add('show');
+  document.getElementById('oqnext').classList.add('show');
+  trackQ('Olympiad',correct);
+}
+
+// ======================== MIND MAP ========================
+function buildMindMap(){
+  const svg=document.getElementById('mindmap-svg');
+  if(svg.dataset.built)return;
+  svg.dataset.built='1';
+  const W=900,H=640;
+  // Nodes: [id, x, y, label, color, icon, parent]
+  const nodes=[
+    {id:'c',x:450,y:320,label:'Adolescence',color:'#6C3CE1',icon:'🌱',r:58,fs:13},
+    {id:'n1',x:180,y:130,label:'Introduction',color:'#0891B2',icon:'📘',r:46,fs:11},
+    {id:'n2',x:710,y:130,label:'Physical Changes',color:'#DB2777',icon:'💪',r:46,fs:11},
+    {id:'n3',x:820,y:360,label:'Female\nRepro. Health',color:'#BE185D',icon:'🩸',r:46,fs:10},
+    {id:'n4',x:680,y:560,label:'Healthy\nAdolescence',color:'#059669',icon:'🥗',r:46,fs:10},
+    {id:'n5',x:220,y:540,label:'Emotional &\nBehavioural',color:'#D97706',icon:'😊',r:46,fs:10},
+    {id:'n6',x:80,y:350,label:'Hormones',color:'#7C3AED',icon:'🧬',r:46,fs:11},
+    // Sub-nodes
+    {id:'s1a',x:60,y:80,label:'Ages 10–19',color:'#0E7490',icon:'📅',r:32,fs:9},
+    {id:'s1b',x:190,y:50,label:"Latin:\n'adolescere'",color:'#0E7490',icon:'📝',r:32,fs:9},
+    {id:'s2a',x:800,y:60,label:'Voice &\nAdam\'s Apple',color:'#9D174D',icon:'🗣️',r:32,fs:9},
+    {id:'s2b',x:880,y:180,label:'Acne &\nSkin',color:'#9D174D',icon:'🧴',r:32,fs:9},
+    {id:'s3a',x:870,y:280,label:'Menstrual\nCycle',color:'#831843',icon:'🔄',r:32,fs:9},
+    {id:'s3b',x:900,y:430,label:'Menarche &\nMenopause',color:'#831843',icon:'📌',r:32,fs:9},
+    {id:'s4a',x:740,y:630,label:'Nutrition\n(Ca, Fe, Protein)',color:'#065F46',icon:'🥛',r:32,fs:9},
+    {id:'s4b',x:590,y:640,label:'Hygiene\n& Exercise',color:'#065F46',icon:'🏃',r:32,fs:9},
+    {id:'s5a',x:130,y:620,label:'Mood Swings\n& Coping',color:'#92400E',icon:'😤',r:32,fs:9},
+    {id:'s5b',x:50,y:480,label:'Self-awareness',color:'#92400E',icon:'🪞',r:32,fs:9},
+    {id:'s6a',x:30,y:260,label:'Testosterone',color:'#5B21B6',icon:'🔵',r:32,fs:9},
+    {id:'s6b',x:30,y:430,label:'Oestrogen\n& Progesterone',color:'#5B21B6',icon:'🩷',r:28,fs:9},
+  ];
+  const edges=[
+    ['c','n1'],['c','n2'],['c','n3'],['c','n4'],['c','n5'],['c','n6'],
+    ['n1','s1a'],['n1','s1b'],['n2','s2a'],['n2','s2b'],
+    ['n3','s3a'],['n3','s3b'],['n4','s4a'],['n4','s4b'],
+    ['n5','s5a'],['n5','s5b'],['n6','s6a'],['n6','s6b'],
+  ];
+  let svgContent='';
+  const nodeMap={};nodes.forEach(n=>nodeMap[n.id]=n);
+  // Edges
+  edges.forEach(([a,b])=>{
+    const na=nodeMap[a],nb=nodeMap[b];
+    svgContent+=`<line x1="${na.x}" y1="${na.y}" x2="${nb.x}" y2="${nb.y}" stroke="${na.color}" stroke-width="2" stroke-opacity="0.4"/>`;
+  });
+  // Nodes
+  nodes.forEach(n=>{
+    const lines=n.label.split('\n');
+    const lh=13;
+    const ty=n.y-((lines.length-1)*lh/2);
+    svgContent+=`<g class="mm-node" onclick="showToast('${n.icon} ${n.label.replace('\n',' ')}')" style="cursor:pointer">
+      <circle cx="${n.x}" cy="${n.y}" r="${n.r}" fill="${n.color}" fill-opacity="0.15" stroke="${n.color}" stroke-width="2"/>
+      <circle cx="${n.x}" cy="${n.y}" r="${n.r-4}" fill="${n.color}" fill-opacity="0.08"/>
+      <text x="${n.x}" y="${n.y-(lines.length>1?lh*0.5+8:4)}" text-anchor="middle" font-size="18">${n.icon}</text>
+      ${lines.map((l,i)=>`<text x="${n.x}" y="${ty+i*lh+14}" text-anchor="middle" font-size="${n.fs}" fill="${n.color}" font-weight="700" font-family="Nunito,sans-serif">${l}</text>`).join('')}
+    </g>`;
+  });
+  svg.innerHTML=`<rect width="${W}" height="${H}" fill="#F5F3FF" rx="18"/>`+svgContent;
+}
+
+// ======================== ACTIVITIES ========================
+const activities=[
+  {title:'🔤 Fill in the Blanks',desc:'Complete the sentences by filling in the key biology terms.',type:'fill',questions:[
+    {q:'The first menstruation in a girl is called ____.',ans:'menarche'},
+    {q:'The voice box that grows during puberty is called the ____.',ans:'larynx'},
+    {q:'Hormones are secreted by the ____ system.',ans:'endocrine'},
+    {q:'The phase where the egg is released from the ovary is called ____.',ans:'ovulation'},
+  ]},
+  {title:'🔀 Match the Column',desc:'Match each term in Column A with its correct definition in Column B.',type:'match',pairs:[
+    ['Menarche','First menstruation'],
+    ['Sebaceous glands','Oil-producing skin glands'],
+    ['Testosterone','Primary male sex hormone'],
+    ['Uterus','Where fertilised egg implants'],
+    ['Endorphins','Happy hormones from exercise'],
+  ]},
+  {title:'✅ Myth Buster',desc:"Decide: Is each statement a Myth or a Fact?",type:'mythfact',items:[
+    {s:'Girls should not exercise during menstruation.',ans:'myth',exp:'Exercise is healthy during periods — it can even reduce cramps by releasing endorphins!'},
+    {s:'Adolescence only involves physical changes.',ans:'myth',exp:'Adolescence includes physical, emotional, behavioural, and social changes.'},
+    {s:'Acne during puberty is caused by increased oil gland activity.',ans:'fact',exp:'Hormones stimulate sebaceous glands to produce more oil, clogging pores.'},
+    {s:"Everyone's puberty starts at the same age.",ans:'myth',exp:'Timing varies for every individual — both earlier and later than peers is normal.'},
+    {s:'Iron helps form haemoglobin in blood.',ans:'fact',exp:'Iron is an essential component of haemoglobin, which carries oxygen in the blood.'},
+  ]},
+  {title:'🧠 Quick Recall Challenge',desc:'Answer these short-answer questions from memory. Then check your answers!',type:'reveal',items:[
+    {q:'Name the 4 phases of the menstrual cycle in order.',ans:'Menstruation → Follicular Phase → Ovulation → Luteal Phase'},
+    {q:'What does the Adam\'s apple indicate?',ans:'Growth of the larynx (voice box) during puberty, more visible in boys'},
+    {q:"What is the difference between menarche and menopause?",ans:'Menarche = first menstruation (onset). Menopause = permanent stopping of menstruation (around ages 45–50)'},
+    {q:'Name 3 healthy coping strategies for emotional changes.',ans:'Journaling, exercise/sports, talking to a trusted adult, art/music, deep breathing'},
+    {q:'Why is calcium important during adolescence?',ans:'Rapid bone growth during adolescence requires calcium for strong, healthy bones and teeth'},
+  ]},
+  {title:'🌀 True or False',desc:"Say TRUE or FALSE for each statement, then reveal the answer!",type:'tf',items:[
+    {s:'The menstrual cycle typically lasts 28–30 days.',ans:true},
+    {s:'Oestrogen is the primary hormone in boys.',ans:false,exp:'Testosterone is the primary male hormone; oestrogen is the primary female hormone.'},
+    {s:'Secondary sexual characteristics are directly involved in reproduction.',ans:false,exp:'Secondary characteristics (voice, hair, breast) are NOT directly linked to reproduction. That is primary characteristics.'},
+    {s:'Endorphins released during exercise help improve mood.',ans:true},
+    {s:'Girls are born with all the eggs they will ever have.',ans:true},
+    {s:'Acne affects only a small percentage of teenagers.',ans:false,exp:'About 85% of teenagers experience acne during puberty.'},
+  ]},
+  {title:"🔬 HOTS: Think Deeper!",desc:"Higher Order Thinking questions. Think, then reveal the model answer.",type:'reveal',items:[
+    {q:"Why is adolescence called a 'period of transition'?",ans:"It's a transition because the individual is no longer a child but not yet a full adult. Biologically, the body shifts from growth to reproductive maturity. Mentally, it is a time of intellectual development and emotional independence, with the brain and hormones still calibrating."},
+    {q:"Explain why a balanced diet is especially critical during adolescence.",ans:"Adolescence is the second fastest growth phase after infancy. The body needs proteins for muscle building, calcium for bone lengthening, and iron for blood formation. Junk food provides 'empty calories' (energy without nutrients) which cannot support this structural development."},
+    {q:"If a girl experiences irregular periods, what could be some possible reasons?",ans:"Stress and anxiety, poor nutrition (especially iron/protein deficiency), intense exercise, hormonal imbalance, illness, or the cycle not yet establishing itself in early adolescence. Medical advice should be sought if irregularity persists."},
+  ]},
+];
+
+function buildActivities(){
+  const grid=document.getElementById('activities-grid');
+  if(grid.dataset.built)return;
+  grid.dataset.built='1';
+  activities.forEach((act,ai)=>{
+    const card=document.createElement('div');card.className='activity-card';
+    card.innerHTML=`<div class="activity-title">${act.title}</div><div class="activity-desc">${act.desc}</div><button class="act-btn" onclick="toggleActivity(${ai})">▶ Start Activity</button><div class="act-area" id="act-${ai}"></div>`;
+    grid.appendChild(card);
+    buildActivityContent(act,ai);
+  });
+}
+function toggleActivity(ai){
+  const area=document.getElementById('act-'+ai);
+  const isOpen=area.classList.contains('show');
+  document.querySelectorAll('.act-area').forEach(a=>a.classList.remove('show'));
+  if(!isOpen){area.classList.add('show');trackActivity()}
+}
+function buildActivityContent(act,ai){
+  const area=document.getElementById('act-'+ai);
+  if(act.type==='fill'){
+    let html='';
+    act.questions.forEach((q,qi)=>{
+      html+=`<p style="margin-bottom:8px;font-size:0.88rem"><strong>${qi+1}.</strong> ${q.q.replace('____',`<input class="fill-blank" id="fb-${ai}-${qi}" placeholder="type here">`)}</p>`;
+    });
+    html+=`<button class="act-btn" style="margin-top:8px" onclick="checkFill(${ai})">Check Answers</button><div id="fb-fb-${ai}" class="act-feedback" style="margin-top:8px;display:none"></div>`;
+    area.innerHTML=html;
+  }else if(act.type==='match'){
+    const shuffled=[...act.pairs.map(p=>p[1])].sort(()=>Math.random()-0.5);
+    let html='<div style="font-size:0.85rem">';
+    act.pairs.forEach((p,i)=>{
+      html+=`<div class="match-item"><strong>${p[0]}</strong> → <select id="ms-${ai}-${i}"><option value="">Select...</option>${shuffled.map(s=>`<option value="${s}">${s}</option>`).join('')}</select></div>`;
+    });
+    html+=`</div><button class="act-btn" style="margin-top:8px" onclick="checkMatch(${ai})">Check</button><div id="ms-fb-${ai}" class="act-feedback" style="display:none"></div>`;
+    area.innerHTML=html;
+  }else if(act.type==='mythfact'){
+    let html='';
+    act.items.forEach((item,i)=>{
+      html+=`<div style="background:var(--card);border-radius:10px;padding:10px;margin-bottom:8px;border:1px solid var(--border)">
+        <p style="font-size:0.88rem;margin-bottom:8px">${item.s}</p>
+        <div style="display:flex;gap:8px">
+          <button class="act-btn" style="background:linear-gradient(135deg,#EF4444,#F87171)" onclick="checkMF(this,${ai},${i},'myth')">🚫 Myth</button>
+          <button class="act-btn" style="background:linear-gradient(135deg,#059669,#10B981)" onclick="checkMF(this,${ai},${i},'fact')">✅ Fact</button>
+        </div>
+        <div id="mf-${ai}-${i}" class="act-feedback" style="display:none"></div>
+      </div>`;
+    });
+    area.innerHTML=html;
+  }else if(act.type==='reveal'||act.type==='tf'){
+    let html='';
+    act.items.forEach((item,i)=>{
+      if(act.type==='reveal'){
+        html+=`<div style="background:var(--card);border-radius:10px;padding:12px;margin-bottom:8px;border:1px solid var(--border)">
+          <p style="font-size:0.88rem;font-weight:600;margin-bottom:8px">${item.q}</p>
+          <button class="show-sol-btn" onclick="toggleSol('sol-${ai}-${i}')">💡 Show Answer</button>
+          <div class="solution-box" id="sol-${ai}-${i}">${item.ans}</div>
+        </div>`;
+      }else{
+        html+=`<div style="background:var(--card);border-radius:10px;padding:10px;margin-bottom:8px;border:1px solid var(--border)">
+          <p style="font-size:0.88rem;margin-bottom:8px">${item.s}</p>
+          <div style="display:flex;gap:8px">
+            <button class="act-btn" style="background:linear-gradient(135deg,#059669,#10B981)" onclick="checkTF(this,${ai},${i},true)">✅ True</button>
+            <button class="act-btn" style="background:linear-gradient(135deg,#EF4444,#F87171)" onclick="checkTF(this,${ai},${i},false)">❌ False</button>
+          </div>
+          <div id="tf-${ai}-${i}" class="act-feedback" style="display:none"></div>
+        </div>`;
+      }
+    });
+    area.innerHTML=html;
+  }
+}
+function shuffleFlashcards(){
+  const grid=document.getElementById('flashcard-grid');
+  if(!grid)return;
+  const cards=[...grid.querySelectorAll('.fc-wc')];
+  for(let i=cards.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));grid.appendChild(cards[j]);}
+  showToast('🔀 Cards shuffled!');
+}
+function toggleSol(id){document.getElementById(id).classList.toggle('show')}
+function checkFill(ai){
+  const act=activities[ai];let score=0;let fb='';
+  act.questions.forEach((q,qi)=>{
+    const val=(document.getElementById(`fb-${ai}-${qi}`).value||'').trim().toLowerCase();
+    const correct=val===q.ans.toLowerCase()||val.includes(q.ans.toLowerCase());
+    if(correct)score++;
+    fb+=`<div style="font-size:0.82rem;margin-bottom:4px">${correct?'✅':'❌'} Q${qi+1}: <strong>${q.ans}</strong></div>`;
+  });
+  const el=document.getElementById(`fb-fb-${ai}`);
+  el.style.display='block';el.className=`act-feedback ${score===act.questions.length?'correct':'wrong'}`;
+  el.innerHTML=`Score: ${score}/${act.questions.length}<br>${fb}`;
+  trackQ('Activities',score===act.questions.length);
+}
+function checkMatch(ai){
+  const act=activities[ai];let score=0;
+  act.pairs.forEach((p,i)=>{
+    const val=document.getElementById(`ms-${ai}-${i}`).value;
+    if(val===p[1])score++;
+  });
+  const el=document.getElementById(`ms-fb-${ai}`);
+  el.style.display='block';el.className=`act-feedback ${score===act.pairs.length?'correct':'wrong'}`;
+  el.textContent=`Score: ${score}/${act.pairs.length}. ${score===act.pairs.length?'Perfect match! 🎉':'Check the correct answers above.'}`;
+  trackQ('Activities',score===act.pairs.length);
+}
+function checkMF(btn,ai,i,choice){
+  const item=activities[ai].items[i];
+  const correct=choice===item.ans;
+  btn.closest('div').querySelectorAll('.act-btn').forEach(b=>b.disabled=true);
+  const el=document.getElementById(`mf-${ai}-${i}`);
+  el.style.display='block';el.className='act-feedback '+(correct?'correct':'wrong');
+  el.textContent=(correct?'✅ Correct! ':'❌ That\'s a '+(item.ans==='myth'?'MYTH':'FACT')+'! ')+(item.exp||'');
+  trackQ('Activities',correct);
+}
+function checkTF(btn,ai,i,choice){
+  const item=activities[ai].items[i];
+  const correct=choice===item.ans;
+  btn.closest('div').querySelectorAll('.act-btn').forEach(b=>b.disabled=true);
+  const el=document.getElementById(`tf-${ai}-${i}`);
+  el.style.display='block';el.className='act-feedback '+(correct?'correct':'wrong');
+  el.textContent=(correct?'✅ Correct! ':'❌ The answer is '+(item.ans?'TRUE':'FALSE')+'. ')+(item.exp||'');
+  trackQ('Activities',correct);
+}
+
+// ======================== REPORT CARD ========================
+function updateReport(){
+  const p=progress;
+  const total=p.questions.total,correct=p.questions.correct,wrong=total-correct;
+  const pct=total>0?Math.round(correct/total*100):0;
+  document.getElementById('stat-total').textContent=total;
+  document.getElementById('stat-correct').textContent=correct;
+  document.getElementById('stat-wrong').textContent=wrong;
+  document.getElementById('stat-pct').textContent=pct+'%';
+  document.getElementById('stat-sec').textContent=p.sectionsVisited.size;
+  document.getElementById('stat-act').textContent=p.activitiesDone;
+  const grade=pct>=90?'A+':pct>=80?'A':pct>=70?'B+':pct>=60?'B':'C';
+  const gb=document.getElementById('grade-badge');
+  gb.textContent=grade;
+  gb.style.background=pct>=80?'rgba(5,150,105,0.35)':pct>=60?'rgba(245,158,11,0.35)':'rgba(239,68,68,0.35)';
+  const bars=document.getElementById('topic-bars');
+  bars.innerHTML='';
+  const topicNames={s1:'Adolescence & Puberty',s2:'Female Repro. System',s3:'Emotional & Behavioural',s4:'Nutrition & Hygiene',s5:'Social Life & Safety',Masterclass:'Masterclass Quiz',Olympiad:'Olympiad Express',Activities:'Activities',Flashcards:'Flashcards'};
+  const strong=[],weak=[];
+  Object.entries(p.questions.byTopic).forEach(([topic,data])=>{
+    const tp=Math.round(data.correct/data.total*100);
+    const name=topicNames[topic]||topic;
+    bars.innerHTML+=`<div class="topic-bar"><div class="topic-label"><span>${name}</span><span>${data.correct}/${data.total} (${tp}%)</span></div><div class="bar-bg"><div class="bar-fill" style="width:${tp}%"></div></div></div>`;
+    if(tp>=70)strong.push(name);else weak.push(name);
+  });
+  document.getElementById('strong-tags').innerHTML=strong.map(t=>`<span class="topic-tag tag-strong">✅ ${t}</span>`).join('')||'<span style="color:var(--text-muted);font-size:0.85rem">Complete more activities to see your strengths!</span>';
+  document.getElementById('weak-tags').innerHTML=weak.map(t=>`<span class="topic-tag tag-weak">📚 ${t}</span>`).join('')||'<span style="color:var(--text-muted);font-size:0.85rem">Great job! No weak areas yet!</span>';
+  const rec=pct>=85?'Excellent work! You have mastered most of the chapter. Challenge yourself with the Olympiad Express!':pct>=65?'Good progress! Revisit the topics marked for practice and try the quizzes again.':'You\'re on your journey! Go through the Read Chapter section and attempt the Masterclass Quiz. You\'ve got this!';
+  document.getElementById('teacher-recommendation').innerHTML=`<strong>👨‍🏫 Teacher says:</strong> ${rec}`;
+}
+function resetProgress(){
+  progress.questions={total:0,correct:0,byTopic:{}};
+  progress.sectionsVisited=new Set();
+  progress.activitiesDone=0;
+  updateReport();showToast('Progress reset!');
+}
+
+// ======================== AI CHAT (ASK DOUBT) ========================
+let chHistory=[];
+let fabHistory=[];
+
+const SYSTEM_PROMPT=`You are an enthusiastic and knowledgeable Biology teacher for Class 7 students in India. Your specialty is the chapter "Adolescence: A Stage of Growth and Change." 
+
+You explain concepts clearly, use simple examples, and relate to everyday experiences. When explaining, you:
+- Use simple language appropriate for 12-14 year olds
+- Relate to Indian context and examples where possible  
+- Explain terms like menarche, menopause, menstrual cycle, hormones, puberty etc. clearly and sensitively
+- Address myths about menstruation and puberty scientifically
+- Encourage healthy habits and positive body image
+- Cover all subtopics: Introduction, Physical Changes, Emotional & Behavioural Changes, Female Reproductive Health, and Healthy Adolescence
+
+Keep responses concise (under 200 words) unless a detailed explanation is truly needed. Be warm, supportive, and scientific.`;
+
+async function callClaudeAPI(history,system){
+  try{
+    const messages=history.map(h=>({role:h.role,content:h.content}));
+    const response=await fetch('https://api.anthropic.com/v1/messages',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({
+        model:'claude-sonnet-4-20250514',
+        max_tokens:1000,
+        system:system,
+        messages:messages
+      })
+    });
+    const data=await response.json();
+    return data.content?.[0]?.text||'Sorry, I could not process that.';
+  }catch(e){
+    return 'Connection error. Please try again in a moment.';
+  }
+}
+
+function addMsg(containerId,text,role){
+  const msgs=document.getElementById(containerId);
+  const div=document.createElement('div');
+  div.className='msg '+role;
+  div.innerHTML=text.replace(/\*\*(.*?)\*\*/g,'<strong>$1</strong>').replace(/\*(.*?)\*/g,'<em>$1</em>').replace(/\n/g,'<br>');
+  msgs.appendChild(div);
+  msgs.scrollTop=msgs.scrollHeight;
+}
+
+async function sendMsg(override){
+  const inp=document.getElementById('ch-input');
+  const text=override||inp.value.trim();
+  if(!text)return;
+  inp.value='';
+  addMsg('ch-msgs',text,'user');
+  chHistory.push({role:'user',content:text});
+  document.getElementById('ch-typing').style.display='block';
+  const reply=await callClaudeAPI(chHistory,SYSTEM_PROMPT);
+  document.getElementById('ch-typing').style.display='none';
+  chHistory.push({role:'assistant',content:reply});
+  addMsg('ch-msgs',reply,'bot');
+}
+
+async function sendFabMsg(override){
+  const inp=document.getElementById('fab-input');
+  const text=override||inp.value.trim();
+  if(!text)return;
+  inp.value='';
+  addMsg('fab-msgs',text,'user');
+  fabHistory.push({role:'user',content:text});
+  document.getElementById('fab-typing').style.display='block';
+  const reply=await callClaudeAPI(fabHistory,'You are a helpful Class 7 Biology tutor. Answer concisely and clearly in under 150 words.');
+  document.getElementById('fab-typing').style.display='none';
+  fabHistory.push({role:'assistant',content:reply});
+  addMsg('fab-msgs',reply,'bot');
+}
+
+let fabOpen=false;
+function toggleFab(){
+  fabOpen=!fabOpen;
+  document.getElementById('fab-panel').classList.toggle('show',fabOpen);
+}
+
+function startMic(targetId){
+  if(!('webkitSpeechRecognition' in window||'SpeechRecognition' in window)){showToast('Voice input not supported.');return}
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  const rec=new SR();rec.lang='en-IN';rec.interimResults=false;rec.continuous=false;
+  rec.onresult=function(e){document.getElementById(targetId).value=e.results[0][0].transcript};
+  rec.start();showToast('🎤 Listening...');
+}
+
+
+// ======================== GLOBAL PAGE-WIDE AMBIENT ANIMATION ========================
+(function(){
+  const canvas = document.getElementById('globalCanvas');
+  if(!canvas) return;
+  const ctx = canvas.getContext('2d');
+  let W, H;
+  function resize(){ W = canvas.width = window.innerWidth; H = canvas.height = document.body.scrollHeight; }
+  resize();
+  window.addEventListener('resize', resize);
+  window.addEventListener('scroll', resize);
+
+  // Bio-themed floating icons
+  const iconPool = ['🧬','🫀','🧠','🔬','💊','🩸','🌿','⚗️','🦠','🔭','💡','🧪','🌱','⚡','🫁','🩺'];
+  const orbs = [];
+  for(let i=0;i<22;i++){
+    orbs.push({
+      x: Math.random()*1600, y: Math.random()*3000,
+      icon: iconPool[Math.floor(Math.random()*iconPool.length)],
+      size: 14 + Math.random()*22,
+      vx: (Math.random()-0.5)*0.22,
+      vy: -0.12 - Math.random()*0.18,
+      opacity: 0.04 + Math.random()*0.09,
+      phase: Math.random()*Math.PI*2,
+      speed: 0.008 + Math.random()*0.012,
+      driftAmp: 20 + Math.random()*40
+    });
+  }
+
+  // Glowing gradient blobs
+  const blobs = [
+    {xf:0.12,yf:0.08,r:320,c0:'rgba(91,165,140,0.055)',speed:0.0006,phase:0},
+    {xf:0.88,yf:0.20,r:280,c0:'rgba(194,91,122,0.045)',speed:0.0008,phase:1.2},
+    {xf:0.50,yf:0.45,r:360,c0:'rgba(139,107,181,0.040)',speed:0.0005,phase:2.4},
+    {xf:0.15,yf:0.70,r:260,c0:'rgba(200,168,58,0.040)',speed:0.0009,phase:0.8},
+    {xf:0.80,yf:0.85,r:300,c0:'rgba(74,139,181,0.050)',speed:0.0007,phase:1.9},
+  ];
+
+  // Thin animated connection lines (like neural network)
+  const nodes = [];
+  for(let i=0;i<28;i++){
+    nodes.push({
+      xf: Math.random(), yf: Math.random(),
+      vxf: (Math.random()-0.5)*0.00012,
+      vyf: (Math.random()-0.5)*0.00010,
+    });
+  }
+
+  let t = 0;
+  function draw(){
+    resize(); // keep canvas sized to page
+    ctx.clearRect(0,0,W,H);
+
+    // ── Drifting gradient blobs ──
+    blobs.forEach(b=>{
+      const bx = b.xf*W + Math.sin(t*b.speed+b.phase)*80;
+      const by = b.yf*H + Math.cos(t*b.speed*0.7+b.phase)*60;
+      const grad = ctx.createRadialGradient(bx,by,0,bx,by,b.r);
+      grad.addColorStop(0, b.c0);
+      grad.addColorStop(1,'rgba(0,0,0,0)');
+      ctx.beginPath();ctx.arc(bx,by,b.r,0,Math.PI*2);
+      ctx.fillStyle=grad;ctx.fill();
+    });
+
+    // ── Neural-network-style node connections ──
+    nodes.forEach(n=>{
+      n.xf += n.vxf; n.yf += n.vyf;
+      if(n.xf<0||n.xf>1) n.vxf*=-1;
+      if(n.yf<0||n.yf>1) n.vyf*=-1;
+    });
+    ctx.lineWidth=0.7;
+    nodes.forEach((n,i)=>{
+      nodes.forEach((m,j)=>{
+        if(j<=i) return;
+        const dx=(m.xf-n.xf)*W, dy=(m.yf-n.yf)*H;
+        const dist=Math.sqrt(dx*dx+dy*dy);
+        if(dist<W*0.18){
+          const alpha=0.055*(1-dist/(W*0.18));
+          ctx.strokeStyle=`rgba(42,107,138,${alpha})`;
+          ctx.beginPath();ctx.moveTo(n.xf*W,n.yf*H);ctx.lineTo(m.xf*W,m.yf*H);ctx.stroke();
+        }
+      });
+    });
+
+    // ── Floating bio icons ──
+    orbs.forEach(o=>{
+      o.x += o.vx + Math.sin(t*o.speed+o.phase)*0.15;
+      o.y += o.vy;
+      o.phase += o.speed;
+      if(o.y < -50){ o.y = H+30; o.x=Math.random()*W; }
+      if(o.x<-40||o.x>W+40){ o.x=Math.random()*W; }
+      const pulse = o.opacity*(0.75+Math.sin(t*0.03+o.phase)*0.25);
+      ctx.save();
+      ctx.globalAlpha = pulse;
+      ctx.font = `${o.size}px serif`;
+      ctx.textAlign='center';ctx.textBaseline='middle';
+      ctx.fillText(o.icon, o.x, o.y);
+      ctx.restore();
+    });
+
+    t++;
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+// ======================== INIT ========================
+trackSection('s1');
+
+// ---- Hero click-burst particles ----
+(function(){
+  const hero=document.querySelector('.hero');
+  if(!hero)return;
+  const colors=['#5BA58C','#C25B7A','#E86B50','#8B6BB5','#C8A83A','#4A8BB5'];
+  hero.addEventListener('click',function(e){
+    const rect=hero.getBoundingClientRect();
+    const ox=e.clientX-rect.left, oy=e.clientY-rect.top;
+    for(let i=0;i<14;i++){
+      const p=document.createElement('span');
+      const angle=(i/14)*Math.PI*2;
+      const dist=40+Math.random()*60;
+      const size=4+Math.random()*7;
+      const c=colors[Math.floor(Math.random()*colors.length)];
+      p.style.cssText=`position:absolute;left:${ox}px;top:${oy}px;width:${size}px;height:${size}px;
+        border-radius:50%;background:${c};pointer-events:none;z-index:10;
+        transform:translate(-50%,-50%);
+        transition:transform 0.6s cubic-bezier(0.2,0.8,0.4,1),opacity 0.6s;`;
+      hero.appendChild(p);
+      requestAnimationFrame(()=>{
+        p.style.transform=`translate(calc(-50% + ${Math.cos(angle)*dist}px), calc(-50% + ${Math.sin(angle)*dist}px))`;
+        p.style.opacity='0';
+      });
+      setTimeout(()=>p.remove(),650);
+    }
+  });
+})();
+
+// ---- Hero content soft parallax on mouse ----
+(function(){
+  const hero=document.querySelector('.hero');
+  const content=document.querySelector('.hero-content');
+  if(!hero||!content)return;
+  hero.addEventListener('mousemove',function(e){
+    const rect=hero.getBoundingClientRect();
+    const dx=(e.clientX-rect.left)/rect.width-0.5;
+    const dy=(e.clientY-rect.top)/rect.height-0.5;
+    content.style.transform=`translate(${dx*10}px,${dy*6}px)`;
+  });
+  hero.addEventListener('mouseleave',()=>{content.style.transform='';});
+})();
+
+// ---- Entrance animation for menu cards ----
+(function(){
+  document.querySelectorAll('.menu-card').forEach((card,i)=>{
+    card.style.opacity='0';
+    card.style.transform='translateY(24px)';
+    setTimeout(()=>{
+      card.style.transition='opacity 0.45s ease, transform 0.45s cubic-bezier(0.23,1,0.32,1)';
+      card.style.opacity='1';card.style.transform='translateY(0)';
+    },80+i*60);
+  });
+})();
+</script>
+</body>
+</html>
